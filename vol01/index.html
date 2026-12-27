@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; font-src 'none'; frame-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Interview Recorder | A Life in Twelve Doorways | Wren &amp; Reason</title>
+<style>
+:root{--paper:#F8F1E5;--clay:#9C4A33;--deep:#6E3324;--gold:#A5762F;--ink:#2C2622;--muted:#615348;--line:#d7c8b8;--white:#fffdf8;--pale:#f3e5d5;--green:#325947;--serif:Georgia,"Times New Roman",serif;font:18px/1.5 Arial,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body,h1,h2,h3,p,blockquote,fieldset,ol,ul{margin:0;padding:0}
+body,button,input,textarea{font-size:1rem;overflow-wrap:anywhere}
+button,input,textarea,summary{font:inherit;color:inherit;min-height:52px;min-width:52px}
+button,summary{cursor:pointer;font-weight:bold;line-height:1.3}
+button{border:1.5px solid var(--clay);border-radius:9px;background:var(--clay);color:#fff;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px}
+button.alt,nav button{color:var(--deep);background:transparent}
+button:hover,button.alt:hover,nav button[aria-current="page"]{color:white;background:var(--deep);border-color:var(--deep)}
+button:disabled,button:disabled:hover{color:var(--muted);background:#f3ebdf;border-color:#c1af9e;cursor:default}
+:focus-visible{outline:3px solid #13534f;outline-offset:4px}
+h1,h2,h3,blockquote{font-family:var(--serif);font-weight:normal;line-height:1.12}
+h1{font-size:clamp(2rem,4.4vw,3.2rem);letter-spacing:-.03em}
+h2{font-size:1.8rem;letter-spacing:-.02em}
+h3{font-size:1.55rem;letter-spacing:-.01em}
+strong{font-weight:bold}
+svg{display:block;flex:none}
+.frame{max-width:1196px;padding:0 42px;margin:auto}
+.imprint,.row,.spread,nav,.progress,.gate,.actions,.metarow,.end{display:flex;align-items:center;gap:15px}
+.spread,.imprint,.gate,.end{justify-content:space-between}
+.end,.row,.spread,.actions,.gate,.metarow{flex-wrap:wrap}
+.imprint{color:var(--deep);padding:15px 0;border-bottom:1px solid var(--gold)}
+.brand{font:1.35rem var(--serif);display:flex;align-items:center;gap:10px;font-weight:bold;letter-spacing:-.025em}
+.series{letter-spacing:.07em}
+.hero{padding:29px 0;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.hero p{margin-top:10px;color:var(--muted);max-width:680px}
+.hero .eyebrow{margin-bottom:10px}#start{margin-top:13px}#codeMessage:empty{display:none}
+.eyebrow{line-height:1.3;letter-spacing:.085em;text-transform:uppercase;font-weight:bold;color:var(--clay)}
+.drawing{width:190px;height:auto;flex-shrink:0}
+nav{gap:12px;flex-wrap:wrap}
+nav button{border-color:#ad8974}
+nav #export{margin-left:auto}
+.bar{border-bottom:1px solid var(--line);padding-bottom:21px}
+.progress{margin-top:19px;gap:18px;color:var(--deep)}
+.track{height:9px;flex:1;background:#e0d0bc;border-radius:6px;overflow:hidden}
+.track div{height:100%;background:var(--green)}
+#notice:not(:empty),#warning:not(:empty){padding:12px 18px;background:#fff9ef;border-left:5px solid var(--gold);color:var(--deep);margin-top:15px}
+#warning:not(:empty){border-color:var(--clay)}
+main{padding:25px 0}
+main:focus{outline:none}
+.gate,.panel,article,.sheet,details,.timeline li,dialog{background:var(--white);border:1px solid var(--line);border-radius:15px}
+.gate{padding:19px 22px;gap:12px}
+.gate p{color:var(--muted);margin-top:2px}
+.gate .actions{flex-wrap:nowrap;gap:10px}
+.gate input{width:128px;letter-spacing:.22em;text-align:center;font-weight:bold}
+#codeMessage:not(:empty){color:var(--deep);font-weight:bold;flex-basis:100%}
+.gate label{font-weight:bold}
+input,textarea{border:1.5px solid #896e58;border-radius:7px;background:white;padding:10px 13px;width:100%;display:block;line-height:1.5;max-width:100%}
+textarea{resize:vertical;min-height:106px}
+input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:21px}
+article{display:flex;flex-direction:column;padding:23px;min-width:0;box-shadow:0 3px 0 #6e332409}
+article .eyebrow{display:flex;align-items:center;gap:10px}
+article .period{color:var(--muted);margin:16px 0 6px}
+article .first{margin:16px 0 24px;flex-grow:1}
+article button{width:100%}
+article .state,.done{color:var(--green);font-weight:bold}
+article .state{padding:0}
+article h3{color:var(--deep)}
+.section{margin:28px 0 18px}
+.section:first-child{margin-top:0}
+.sub{color:var(--muted);margin-top:8px}
+.interview,.chronology{max-width:865px;margin:auto}
+.interview h2{font-size:clamp(1.85rem,4vw,2.5rem);margin-top:6px}
+.sheet,.panel{padding:24px;margin:20px 0}
+.panel{background:var(--pale);border-color:#d8bba1}
+.panel blockquote{font-size:1.6rem;margin:9px 0 14px;line-height:1.27}
+.panel p{color:var(--deep)}
+.intro label,.sheet label,.panel label,.answer label{display:block;font-weight:bold;color:var(--deep)}
+.panel label,.answer label,.sheet label:not(:first-child){margin-top:16px}
+label textarea,label input{margin-top:5px;font-weight:normal;color:var(--ink)}
+.metarow{display:grid;grid-template-columns:1fr 1fr minmax(160px,.65fr);margin:24px 0 6px}
+details{margin:14px 0;overflow:visible}
+summary{padding:17px 22px;font-size:1.1rem;color:var(--deep)}
+details[open]>summary{border-bottom:1px solid var(--line);background:#fcf7ee;border-radius:15px 15px 0 0}
+.questions{list-style:none;padding:0 22px}
+.questions li{padding:21px 0;border-top:1px solid var(--line)}
+.questions li:first-child{border:0}
+.ask{display:grid;grid-template-columns:40px 1fr;gap:8px;font-size:1.2rem;line-height:1.38}
+.num{font-weight:bold;color:var(--clay)}
+.answer{margin-top:12px;margin-left:48px}
+.answer button{padding:9px 17px}
+.answer label{margin-top:0}
+.hint{margin:18px 22px 0;color:var(--muted)}
+.tip{font-family:var(--serif);font-style:italic;font-size:1.2rem;color:var(--deep);margin:19px 0 2px}
+.sheet h3{margin-bottom:18px}
+.saved{color:var(--green);min-height:27px}
+.timeline{list-style:none;margin:24px 0}
+.timeline li{margin:10px 0;padding:18px;display:grid;align-items:center;grid-template-columns:154px auto auto;gap:12px}
+.timeline .year{color:var(--clay);font:bold 1.45rem var(--serif)}
+.timeline li button{justify-self:end}
+.timeline h3{font-size:1.2rem;margin-bottom:5px}
+.timeline .place{font-weight:bold}
+.timeline .period{color:var(--muted)}
+.privacy{padding:23px 0;color:var(--muted);border-top:1px solid var(--gold);margin-top:10px}
+.privacy p{max-width:770px}
+.privacy .end:last-child{border-top:1px solid var(--line);margin-top:20px;padding-top:15px;color:var(--deep)}
+dialog{color:var(--ink);width:min(480px,90%);padding:24px}
+dialog::backdrop{background:#2c262291}
+dialog p{margin:15px 0 22px}
+.compact .hero{display:none}
+.compact .imprint{margin-bottom:18px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.drawing{width:150px}.frame{padding:0 25px}.gate{align-items:flex-start}.timeline li{grid-template-columns:120px auto auto}}
+@media(max-width:690px){.frame{padding:0 16px}.series{letter-spacing:0}.brand{font-size:1.12rem;gap:7px}.imprint{gap:6px;flex-wrap:wrap;padding:13px 0}.brand svg{width:25px}.drawing,nav svg{display:none}.hero{padding:20px 0}.hero .eyebrow{margin-bottom:6px}.hero p{margin-top:8px}.grid{grid-template-columns:1fr;gap:16px}nav{gap:6px}nav button{padding:10px 5px;flex:auto}nav #export{margin:0}.bar{padding-bottom:14px}.progress{margin-top:13px;gap:12px}.gate,article,.sheet,.panel{padding:17px}.gate .actions{width:100%;flex-wrap:wrap}.gate .actions>*{flex:1}.gate input{max-width:145px}.metarow{grid-template-columns:1fr 125px;gap:13px}.metarow label:first-child{grid-column:span 2}.timeline li{grid-template-columns:1fr auto;gap:5px 10px;padding:14px}.timeline .year{grid-column:span 2}.timeline li button{padding:11px}.section{margin:20px 0 13px}.section h2{font-size:1.6rem}.compact .imprint{margin-bottom:14px}main{padding:17px 0}.questions{padding:0 15px}.questions li{padding:18px 0}.answer{margin-left:0}.ask{grid-template-columns:31px 1fr;font-size:1.13rem}.hint{margin:15px 15px 0}summary{padding:17px 15px}.panel blockquote{font-size:1.42rem}.panel,.sheet{margin:16px 0}.privacy{padding-top:16px}.end button{flex:1 1 140px}}
+@media(max-width:360px){.metarow{grid-template-columns:1fr}.metarow label:first-child{grid-column:1}.gate .actions>*{flex-basis:100%}.gate input{max-width:none}}
+@media (forced-colors:active){button{border:2px solid ButtonText}.track div{background:Highlight}}
+</style>
+</head>
+<body>
+<div class="frame">
+<header>
+<div class="imprint">
+<div class="brand"><svg width="30" height="35" viewBox="0 0 30 35" fill="none" aria-hidden="true"><path d="M2 33V15a13 13 0 0 1 26 0v18zM7 33V15a8 8 0 0 1 16 0v18M7 16h16" stroke="currentColor" stroke-width="2.2"/><circle cx="18" cy="24" r="2.3" fill="#A5762F"/></svg>Wren &amp; Reason</div>
+<span class="series">TALK · Volume 01</span>
+</div>
+<div class="hero">
+<div><div class="eyebrow">Interview Recorder</div>
+<h1>A Life in Twelve Doorways</h1>
+<p>Listen first. Keep the words your storyteller chooses.</p><button type="button" id="start">Try Doorway 01 →</button></div>
+<svg class="drawing" width="200" height="151" viewBox="0 0 200 151" aria-hidden="true">
+<path d="M6 140h188M30 146h143" stroke="#A5762F" stroke-width="1.6"/>
+<path d="M46 139V54a54 54 0 0 1 108 0v85" fill="#E5C6A2"/>
+<path d="M53 139V54a47 47 0 0 1 94 0v85" fill="#6E3324"/>
+<path d="M62 138V54a38 38 0 0 1 76 0v84" fill="#F8F1E5"/>
+<path d="M63 55h74M100 55V16M100 55L73 28M100 55l27-27" fill="none" stroke="#6E3324" stroke-width="3"/>
+<path d="M62 93Q93 70 137 106v32H62" fill="#dbb575"/><path d="M62 110q42-22 76 8v20H62" fill="#5b7259"/>
+<path d="M62 57l51 8v65l-51 8" fill="#9C4A33"/><path d="M69 65l36 6v22l-36-1zM69 100l36-1v25l-36 6z" stroke="#6E3324" stroke-width="2" fill="none"/>
+<circle cx="106" cy="97" r="3" fill="#f2d795"/>
+<path d="M23 139l-4-21h23l-4 21M159 139l-4-21h23l-4 21" fill="#9C4A33"/>
+<path d="M30 118q-1-15-8-37M166 118q4-22 15-35" fill="none" stroke="#325947" stroke-width="2"/>
+<path d="M29 113q-21-2-21-18 16 1 21 18M26 99q0-19 14-22-1 16-14 22M23 90Q9 81 11 66q13 5 12 24M167 115q-16-7-13-21 10 4 13 21M169 108q11-18 24-15-5 13-24 15M177 90q-3-18 10-23 2 14-10 23" fill="#5b7259"/>
+</svg>
+</div>
+<div class="bar">
+<nav aria-label="Interview tools">
+<button type="button" id="all">Doorways</button>
+<button type="button" id="time">Timeline</button>
+<button type="button" id="export"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v14m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Download TXT</button>
+</nav>
+<div class="progress"><span id="status" aria-live="polite"></span><div class="track" aria-hidden="true"><div id="fill"></div></div></div>
+</div>
+</header>
+<div id="warning" role="alert"></div>
+<div id="notice" role="status" aria-live="polite"></div>
+<main id="main" tabindex="-1"><noscript>Turn on JavaScript in this browser to open the interview pages.</noscript></main>
+<footer class="privacy">
+<div class="end">
+<p><strong>About your notes</strong><br>This notebook saves typed text in this browser on this device. It uses no microphone. Others who use this browser may see your notes. Ask before sharing. Download a copy before clearing browser data.</p>
+<button id="reset" class="alt" type="button">Reset all</button>
+</div>
+<div class="end"><span>A Life in Twelve Doorways · Eunju Song</span><span>Wren &amp; Reason</span></div>
+</footer>
+</div>
+<dialog id="confirm" aria-labelledby="resetTitle" aria-describedby="resetText">
+<h2 id="resetTitle">Erase this notebook?</h2>
+<p id="resetText">Reset erases all twelve interviews, clears progress and locks Doorways 02–12 in this browser. Downloaded copies stay on your device. You cannot undo this.</p>
+<div class="actions"><button id="cancel" type="button" class="alt" autofocus>Cancel</button><button id="erase" type="button">Erase all notes</button></div>
+</dialog>
+<script id="doorData" type="application/json">[{"n":1,"title":"The First Door I Opened Alone","period":"Early childhood","first":"What was on the other side of the first door you opened by yourself?","q":["Where would I have to stand to see that door?","What could you see from the height you were then?","How did you get up high enough to reach the handle?","How did the handle feel against your palm?","Who usually opened that door for you?","What had you seen them do that you tried for yourself?","What sound told you the door was opening?","How did the light change as it swung open?","What smell came through the crack?","Where did your eyes go first?","What did you have to step over or reach around?","What was the first thing you touched inside?","Who got to hear about it afterward?","How did you show someone else what you could do?","What new places could you get to after that?","How would you tell it in the words you used back then?"],"follow":["What color would you use to draw the door?","Where were your feet?","Which part took the most work?","How far did the door open?","What else was about your size in there?","What happened to the door when you let go?"],"second":["What would a grown-up have missed from way up there?","How did it go the next time you tried that door?"]},{"n":2,"title":"The Door to a Classroom","period":"School days","first":"What told you it was time to come in and take your place?","q":["How did you get there on an ordinary morning?","What did you carry in with you?","What did you hang up or tuck away before the lesson?","Who was easy to spot from the door?","What made one seat better than another?","What could you see scratched into the desk or table?","Which sound could you pick out with your eyes closed?","What did the room smell like on a rainy day?","How did the person teaching you get everyone's attention?","What did they show you with their hands?","What happened when it was your turn to try?","What did you learn from the person beside you?","What would get a laugh in the middle of a lesson?","Where did you look when your mind wandered?","What did you take home to show somebody?","Which of those lessons still comes in handy?"],"follow":["What was written up front?","Where was the brightest spot?","What did you have to share?","Whose voice stands out?","What came out of a drawer or a box?","How did you know the lesson was over?"],"second":["What did you practice on your own when nobody was watching?","How would you teach that lesson to me now?"]},{"n":3,"title":"A Neighbor’s Screen Door","period":"Growing up","first":"How did you let your neighbor know you were there?","q":["What was the shortest way from your place to theirs?","Where would you stop along the way?","How could you tell from outside that someone was home?","Whose footsteps could you tell apart from the others?","What name did your neighbor call you?","How did you know it was a good time to stay?","Which house rule took you a while to figure out?","What had a smell all its own at that place?","Where did the two of you like to sit or stand?","What could you see going by from there?","What did your neighbor keep doing while you talked?","What did you get to help with?","What went back and forth between your homes?","Which of your neighbor's sayings can you still hear?","What was your cue to head home?","What did you tell the folks at home about your visit?"],"follow":["Where would you wait for an answer?","What did the door sound like when it shut?","Which little thing was always in the same spot?","What was within easy reach of your neighbor's chair?","How did the visit change when others came by?","What did you call out as you left?"],"second":["What did you notice the first time you saw your neighbor in town?","Which small kindness from that visit have you passed along?"]},{"n":4,"title":"The Back Door at Work","period":"A first job","first":"What was waiting for you to do when you walked in?","q":["How did you find out about the job?","Who showed you which way to come in?","What did you put on before you started?","How could you tell who'd been there a while?","What was the first tool you learned to handle?","Where did that tool go at the end of the day?","What noise set the pace of the work?","What smell followed you home?","Which part of the job looked easier than it was?","What shortcut did somebody show you?","What words did people use there that were new to you?","Where could you take a few minutes to yourself?","What happened when things got busy?","How did you tell when the work was good enough?","By the end of the week, what could you do without help?","What habit from that job would I notice in you today?"],"follow":["What was underfoot while you worked?","How did you keep track of the time?","What did you have to count?","Who could you ask for a hand?","Which part could you still do by feel?","Who took over when your work was done?"],"second":["What would you put in the hands of a newcomer on day one?","Which part of the job would you save for yourself?"]},{"n":5,"title":"A Key of My Own","period":"Starting out","first":"Where did you go first when you could come and go on your own?","q":["How did that place come to be yours to use?","Who handed over the key or showed you the way in?","What directions came with it?","Where did you keep the key so you could find it in a hurry?","What trick did you learn to get the lock to turn?","What could you hear from just inside the entrance?","How did the air smell when you first opened up?","What did you bring in on that first trip?","Which corner did you claim for yourself?","Which decisions were up to you for the first time?","Who else knew their way around the place?","What time of day did you like being there best, and why?","What did you learn to take care of on your own?","How did you make use of an hour to yourself?","What was your routine for locking up?","What did that bit of independence mean to you then?"],"follow":["How would you describe the key to someone looking for it?","What else was in your pocket or bag?","What sound did the lock make when it caught?","Where did you set everything down?","What could you leave there overnight?","What was different when you came back the next day?"],"second":["What would you have liked a friend to see there?","How did having that space change the way you spent your time?"]},{"n":6,"title":"The Door We Painted","period":"Making a home","first":"What did you change that made the place feel more like home?","q":["What did that spot look like before you got started?","How did you settle on what to do with it?","Where did you first see something like what you wanted?","Whose opinion did you want to hear?","What did you already have that you could put to use?","Where did you go for the rest of what you needed?","What had to be moved out of the way?","How did you get started that day?","What sound would I have heard from the next room?","What could you still smell when the work was done?","What turned out a little differently than you planned?","How did you make the best of that surprise?","Who noticed the change first?","Where did you stand to get a good look at it?","How did you use that part of the house afterward?","Which detail would you want in a picture of that home?"],"follow":["What shade was it in the daylight?","What did you have to measure?","Which part took a steady hand?","What did you borrow for the day?","Where did you take a break?","What small touch did you add at the very end?"],"second":["Which part of the work would you show a visitor up close?","If you did it all over again, what would you keep just as it was?"]},{"n":7,"title":"Making Room for Someone","period":"A growing household","first":"Who came through the door, and what had you done to get ready?","q":["What did the room look like before you moved anything?","Where did you find a little extra space?","What did you borrow or make for the occasion?","What was your first sign that someone had arrived?","What were you holding when the door opened?","What sound came in from outside?","Which smells would a newcomer have noticed?","What did you say as you let them in?","Where did the two of you settle in?","What took a little getting used to?","How did you work out who got up first?","What did you learn about sharing a small space?","Which household rule got a little looser?","What could this person do that surprised you?","When did you first catch yourself doing things their way?","What part of that welcome would you offer again?"],"follow":["Where would a visitor put a coat?","What could you see from the extra seat?","How did the place sound after dark?","What was within reach of the bed?","Who else stopped by to say hello?","What went on the table the next morning?"],"second":["What would the newcomer have found odd about your ways?","Which of your own little habits did you pass along?"]},{"n":8,"title":"The Door on Moving Day","period":"A change of address","first":"What do you see yourself carrying through the door on moving day?","q":["Where did the packing begin?","What did you use to wrap the breakable things?","How did you mark what went where?","Which box did you keep close by?","What turned up behind the furniture?","How did the empty rooms sound?","Who had a knack for fitting things through tight spots?","What did you leave for the next person?","Which stretch of the trip stands out?","What helped you spot the right building?","How did the new place smell when you walked in?","Where did you set down the first load?","What had to go back out the door?","How did you decide where the big pieces would go?","What did you eat that first night?","When did the new address start to roll off your tongue?"],"follow":["What sort of day was it outside?","Which job took the longest?","What did you use to prop the door open?","Where did you stop to catch your breath?","What could you hear through the new walls?","Which box would you open first if you did it again?"],"second":["Who was the first person you gave the new address to?","What took you the longest to find after the move?"]},{"n":9,"title":"A Place at the Meeting Hall","period":"Community years","first":"What was going on when you first stepped into the meeting hall?","q":["How did you hear about the gathering?","What drew you there that day?","Which entrance did the regulars use?","Who made a spot for you?","What could you smell from your seat?","How could you tell things were about to start?","What did people call each other?","Whose voice could you hear from the back row?","Which small job fell to you?","What did you watch someone else do before you tried it?","How did you settle on a plan when ideas differed?","What could always get a laugh out of that crowd?","When did someone first turn to you for advice?","What happened after most people went home?","How did the group change the neighborhood?","What kept you coming back through that door?"],"follow":["What was up on the walls?","How were the chairs arranged?","What got passed from hand to hand?","Where did the quiet conversations happen?","Who usually had the keys?","What did you put away before you left?"],"second":["What would you show a newcomer about how the group worked?","Which idea from those meetings made its way home with you?"]},{"n":10,"title":"Back Through a Familiar Door","period":"A return visit","first":"What told you this was the place, even before you got to the door?","q":["What brought you back that time?","How did you find your way there?","What had you pictured on the way over?","Which detail came as a surprise up close?","Where did you pause for a better look?","How did the door feel in your hand?","What smell took you straight back to another day?","Where did your feet take you without much thought?","What seemed a different size this time?","Which sounds still belonged to the place?","Who would have known just where to find you there?","What did you see that you used to walk right past?","How were people using the space now?","What story did you tell about the visit afterward?","Which detail would you put in a sketch of the place?","What do you understand now about the person you were then?"],"follow":["What was across the street?","Where did the light fall inside?","What, if anything, was written on the door now?","What colors stand out from that visit?","How far could you see from the doorway?","What would you look for on another trip?"],"second":["Which two pictures of that place would you put side by side?","What would you tell someone who knew it only in the old days?"]},{"n":11,"title":"A Door I Open for Myself","period":"A newer routine","first":"Which door do you head for when you have a little time of your own?","q":["How did you get started with this routine?","Where did you find room for it in your day?","What do you get ready ahead of time?","Who knows to look for you there?","What do you notice as you cross the threshold?","Which smell goes with this part of your day?","What do your hands do first?","How do you find a comfortable pace?","What can you hear once you settle in?","What did you have to figure out for yourself?","Whose tip was worth trying?","What comes easily now that took a while at first?","How do you fit it in on a busy day?","What tells you it's time to wrap up?","How do you feel on the way back out?","What would you like to try the next time you go?"],"follow":["What time of day suits you best?","Where do you leave your shoes or coat?","What would I see if I stood nearby for a minute?","Which part do you like to take slowly?","What changes with the seasons?","Who would enjoy trying this with you?"],"second":["How would you spend an extra ten minutes in that spot?","What have you noticed lately that you missed at the start?"]},{"n":12,"title":"The Door I’d Open for You","period":"Today","first":"Which door would you like to open for a visitor today?","q":["Who would you like to have beside you?","How would you describe the way to this door?","What time would you tell your guest to come?","How would you greet each other?","What would you hope your guest noticed right away?","Which way would you turn once you were inside?","What scent would drift over to you?","Where could the two of you get comfortable?","What might make you both stop talking and listen?","What would you put in your visitor's hands?","Which story would you tell about this place?","What would you like to hear about in return?","Who else might drop in?","What would you save for the last few minutes?","What words would you send your guest off with?","What would you like your visitor to tell someone about you?"],"follow":["What would your guest need to bring along?","Which seat would you offer?","What might the two of you share to eat?","Where would you point first?","What could you enjoy together in silence?","How would you spend a second visit?"],"second":["Which of the other doors in your story would you show me next?","What would you like the last line of your story to say?"]}]</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), doors=JSON.parse($('doorData').textContent);
+const key='wren.talk.vol01.interviews.v1', two=n=>String(n).padStart(2,'0'), main=$('main');
+const fresh=()=>({open:false,entries:doors.map(()=>({done:false}))});
+let book=fresh();
+function warn(){ $('warning').textContent='This browser could not save your changes. Download TXT before closing this page.'; }
+try{
+ const raw=localStorage.getItem(key);
+ if(raw){const obj=JSON.parse(raw);if(!obj||typeof obj.open!=='boolean'||!Array.isArray(obj.entries)||obj.entries.length!==12||!obj.entries.every(o=>o&&typeof o.done==='boolean'&&Object.values(o).every(v=>typeof v==='string'||typeof v==='boolean')))throw Error();
+ book=obj;}
+}catch(e){warn()}
+function store(){
+ try{localStorage.setItem(key,JSON.stringify(book));$('warning').textContent='';return true}
+ catch(e){warn();return false}
+}
+function node(tag,cl,text){
+ const el=document.createElement(tag);if(cl)el.className=cl;
+ if(text!==undefined)el.textContent=text;return el;
+}
+function button(text,func,cl='',id=''){
+ const b=node('button',cl,text);b.type='button';if(id)b.id=id;b.addEventListener('click',func);return b
+}
+function notify(t){$('notice').textContent=t}
+function progress(){
+ const n=book.entries.filter(r=>r.done).length;
+ $('status').textContent=n+' of 12 complete';$('fill').style.width=(100*n/12)+'%';
+ $('export').disabled=!book.entries.some(used);
+}
+function clear(view){
+ main.replaceChildren();notify('');document.body.classList.toggle('compact',view!=='home');
+ $('all').removeAttribute('aria-current');$('time').removeAttribute('aria-current');
+ if(view==='home')$('all').setAttribute('aria-current','page');
+ if(view==='timeline')$('time').setAttribute('aria-current','page');
+ progress()
+}
+function focusPage(){
+ main.focus();window.scrollTo(0,0)
+}
+function used(e){return Object.keys(e).some(k=>typeof e[k]==='string'&&e[k].trim())}
+function section(title,sub){
+ const box=node('div','section');box.append(node('h2','',title));if(sub)box.append(node('p','sub',sub));return box
+}
+function home(move=true){
+ clear('home');
+ $('start').hidden=book.open;$('start').textContent=(used(book.entries[0])||book.entries[0].done?'Return to':'Try')+' Doorway 01 →';
+ if(!book.open){
+ const gate=node('section','gate');gate.setAttribute('aria-label','Book code');
+ const text=node('div'),label=node('label','','Unlock Doorways 02–12');label.htmlFor='code';
+ const hint=node('p','','Four-digit code on page 182.');hint.id='guide';
+ text.append(label,hint);
+ const actions=node('div','actions'),code=node('input');code.id='code';code.inputMode='numeric';code.autocomplete='off';
+ code.setAttribute('aria-describedby','guide codeMessage');code.type='text';
+ const msg=node('div');msg.id='codeMessage';msg.setAttribute('role','status');
+ function unlock(){
+ if(code.value.trim()!=='6101'){code.setAttribute('aria-invalid','true');msg.textContent='That code did not match. Check page 182 and try again.';code.focus();code.select();return}
+ book.open=true;store();home();notify('All 12 doorways are open. Your notes are right where you left them.')
+ }
+ code.addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
+ actions.append(code,button('Unlock',unlock,'','unlock'));gate.append(text,actions,msg);main.append(gate)
+ }
+ const grid=node('div','grid');
+ main.append(section('Choose a doorway',book.open?'All 12 interviews are open. You can return to any one.':''),grid);
+ doors.forEach((d,i)=>{
+  const e=book.entries[i],locked=!book.open&&i!==0;
+  const card=node('article'),top=node('div','spread');
+  top.append(node('div','eyebrow','Doorway '+two(d.n)));
+  if(e.done||used(e))top.append(node('span','state',e.done?'Complete':'In progress'));
+  const b=button(locked?'Locked · View code entry':(e.done?'Review interview':used(e)?'Continue interview':'Open interview')+' →',()=>{
+   if(locked){$('code').focus();$('codeMessage').textContent='Enter the book code here to open Doorway '+two(d.n)+'.';return}
+   interview(i)
+  },locked?'alt':'','door'+d.n);
+  b.setAttribute('aria-label',b.textContent+' for Doorway '+two(d.n));
+  card.append(top,node('p','period',d.period),node('h3','',d.title),node('p','first',d.first),b);grid.append(card)
+ })
+ if(move)focusPage()
+}
+function interview(i){
+ if(i&&!book.open){home();return}
+ clear('interview');
+ const d=doors[i],e=book.entries[i],body=node('section','interview');
+ const saved=node('p','saved');saved.id='saved';saved.setAttribute('role','status');
+ function field(k,text,rows=0){
+  const label=node('label','',text),input=node(rows?'textarea':'input');input.id=k;
+  if(rows)input.rows=rows;else input.type='text';
+  input.value=e[k]||'';input.autocomplete='off';input.spellcheck=false;
+  input.addEventListener('input',()=>{e[k]=input.value;const ok=store();if(saved.textContent!==(ok?'Saved on this device.':'Changes held only on this page.'))saved.textContent=ok?'Saved on this device.':'Changes held only on this page.';progress()});
+  label.append(input);return label
+ }
+ body.append(node('div','eyebrow','Doorway '+two(d.n)+' · '+d.period),node('h2','',d.title));
+ const panel=node('div','panel');
+ panel.append(node('div','eyebrow','The First Question'),node('blockquote','first',d.first),node('p','',"If you'd rather skip this one, that's fine."),field('first','Opening notes',3));
+ const meta=node('div','metarow');meta.append(field('name','Name'),field('place','Place'),field('year','Year'));
+ body.append(meta,node('p','sub','Use a year or a range, such as 1962 or 1960s. Leave any field blank.'),panel);
+ body.append(node('h3','','Questions to choose from'),node('p','sub','Pick one that fits the moment. Open a note under any question to write an answer.'));
+ const groups=[['Questions 1–8',d.q.slice(0,8),'q',1],['Questions 9–16',d.q.slice(8),'q',9],['If the Story Stops',d.follow,'f',1],['Second visit',d.second,'s',1]];
+ groups.forEach(([title,questions,prefix,start],g)=>{
+  const detail=node('details'),ol=node('ol','questions');detail.id='group'+g;detail.open=g===0;ol.start=start;
+  detail.append(node('summary','',title));
+  if(g===2)detail.append(node('p','hint','Take your time.'));
+  questions.forEach((q,j)=>{
+   const item=node('li'),ask=node('div','ask'),n=start+j,k=prefix+n;
+   const id=(prefix==='q'?'Question':prefix==='f'?'Follow-up':'Second visit')+' '+n;
+   const num=node('span','num',two(n));num.setAttribute('aria-hidden','true');
+   ask.append(num,node('span','question',q));item.append(ask);
+   const area=node('div','answer');
+   function showNote(focus){
+    area.replaceChildren(field(k,'Notes · '+id,3));
+    if(focus)area.querySelector('textarea').focus()
+   }
+   if(e[k])showNote(false);else{const add=button('Add a note',()=>showNote(true),'alt','add'+k);add.setAttribute('aria-label','Add a note for '+id);area.append(add)}
+   item.append(area);ol.append(item)
+  });
+  detail.append(ol);body.append(detail)
+ });
+ const page=node('div','sheet');
+ page.append(node('h3','','Words to keep'),field('paragraph','Your paragraph',6),field('line','One line to keep',3));body.append(page);
+ const actions=node('div','actions');
+ function done(){
+  $('done').textContent=e.done?'Mark incomplete':'Mark complete';
+  $('doneStatus').textContent=e.done?'Doorway '+two(d.n)+' is complete.':'Doorway '+two(d.n)+' is open for notes.'
+ }
+ const doneStatus=node('p','sub');doneStatus.id='doneStatus';doneStatus.setAttribute('aria-live','polite');
+ actions.append(button('',()=>{e.done=!e.done;store();progress();done()},'','done'),button('All doorways',()=>home(),'alt','back'));
+ if(book.open&&i<11)actions.append(button('Doorway '+two(d.n+1)+' →',()=>interview(i+1),'alt','next'));
+ body.append(saved,actions,doneStatus);main.append(body);done();focusPage()
+}
+function dateOrder(item){
+ const y=(item.e.year||'').match(/\b[0-9]{4}/);return y?Number(y[0]):Infinity
+}
+function ordered(){
+ return doors.map((d,i)=>({d,i,e:book.entries[i]})).filter(r=>!r.i||book.open).sort((a,b)=>dateOrder(a)-dateOrder(b)||a.i-b.i)
+}
+function timeline(){
+ clear('timeline');
+ const body=node('section','chronology'),ol=node('ol','timeline');
+ body.append(section('Timeline','Entries follow the first four-digit year you write. Undated stories come last. Pick an interview to add a place or change a year.'));
+ if(!book.open)body.append(node('p','sub','Enter the book code under Doorways to see all twelve places.'));
+ ordered().forEach(({d,e,i})=>{
+  const li=node('li'),info=node('div');li.dataset.n=d.n;
+  info.append(node('h3','',two(d.n)+' · '+d.title),node('p','place',(e.place||'').trim()||'No place entered'),node('div','period',e.done?'Complete':used(e)?'In progress':'No notes yet'));
+  const b=button('Open',()=>interview(i),'alt');b.setAttribute('aria-label','Open Doorway '+two(d.n));
+  li.append(node('div','year',(e.year||'').trim()||'Undated'),info,b);ol.append(li)
+ });
+ body.append(ol,button('All doorways',()=>home(),'alt'));main.append(body);focusPage()
+}
+function download(){
+ const list=ordered().filter(r=>used(r.e));if(!list.length)return;
+ const lines=['A Life in Twelve Doorways','TALK · Volume 01','','Timeline',''];
+ list.forEach(({d,e})=>lines.push([e.year,e.place,'Doorway '+two(d.n)+' · '+d.title].filter(t=>t&&t.trim()).join(' | ')));
+ lines.push('','Interview notes');
+ list.sort((a,b)=>a.i-b.i).forEach(({d,e})=>{
+  lines.push('','Doorway '+two(d.n)+' · '+d.title);
+  function entry(k,label,short=false){
+   if(e[k]&&e[k].trim()){if(short)lines.push(label+' — '+e[k]);else lines.push('',label,e[k])}
+  }
+  entry('name','Name',true);entry('place','Place',true);entry('year','Year',true);
+  entry('first',d.first);
+  for(const [prefix,questions,title] of [['q',d.q,'Question'],['f',d.follow,'Follow-up'],['s',d.second,'Second visit']]){
+   questions.forEach((q,i)=>entry(prefix+(i+1),title+' '+(i+1)+' · '+q))
+  }
+  entry('paragraph','Your paragraph');entry('line','One line to keep')
+ });
+ const blob=new Blob([lines.join('\n')+'\n'],{type:'text/plain;charset=utf-8'}),href=URL.createObjectURL(blob),a=node('a');
+ a.href=href;a.download='A-Life-in-Twelve-Doorways.txt';document.body.append(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(href),15000);
+ notify('TXT prepared with '+list.length+(list.length===1?' interview.':' interviews.')+' Keep your copy in a private place.')
+}
+$('start').addEventListener('click',()=>interview(0));$('all').addEventListener('click',()=>home());$('time').addEventListener('click',timeline);$('export').addEventListener('click',download);
+$('reset').addEventListener('click',()=>$('confirm').showModal());
+$('cancel').addEventListener('click',()=>$('confirm').close());
+$('erase').addEventListener('click',()=>{
+ $('confirm').close();let ok=true;
+ try{localStorage.removeItem(key);$('warning').textContent=''}catch(e){ok=false;$('warning').textContent='This browser could not clear stored data. Check the browser settings.'}
+ book=fresh();home();notify(ok?'Notebook reset. Doorway 01 is open.':'This page has been cleared.')
+});
+home(false);
+</script>
+</body>
+</html>
