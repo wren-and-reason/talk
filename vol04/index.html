@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; font-src 'none'; frame-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>One Recipe, Two Kitchens · Interview Recorder · Wren &amp; Reason</title>
+<style>
+:root{--paper:#F8F1E5;--clay:#9C4A33;--dark:#6E3324;--gold:#A5762F;--ink:#2C2622;--sub:#635345;--card:#fffdf8;--rule:#d2bda3;--pink:#f5e4d7;--green:#264d43;--book:Georgia,"Times New Roman",serif;--gap:clamp(1rem,2.1vw,1.6rem);background:var(--paper);color:var(--ink);font:18px/1.48 Arial,sans-serif;overflow-wrap:anywhere}
+*{box-sizing:border-box;min-width:0}
+body,h1,h2,h3,h4,p,figure,blockquote,ul,ol{margin:0;padding:0}
+body{border-top:6px solid var(--clay)}
+h1,h2,h3,blockquote,.book{font:normal 1.8rem/1.12 var(--book);letter-spacing:-.022em}
+h1{font-size:clamp(2rem,4.3vw,3.1rem);color:var(--dark)}
+h2{font-size:clamp(1.75rem,3vw,2.25rem)}
+h3{font-size:1.55rem}
+blockquote{font-size:clamp(1.5rem,2.5vw,2.05rem);line-height:1.18}
+p{max-width:62ch}
+button,input,textarea,select,summary{font:inherit;min-height:52px;min-width:52px;padding:.6rem .85rem;line-height:1.35;border-radius:7px;border:1.5px solid var(--clay)}
+button,summary{font-weight:700;cursor:pointer;background:transparent;color:var(--dark)}
+button{display:inline-flex;justify-content:center;align-items:center;gap:.55rem;max-width:100%}
+summary{border:0;border-radius:0;padding-left:.15rem}
+button:hover,summary:hover{background:var(--pink)}
+button.main,button[aria-pressed=true]{background:var(--clay);color:white}
+button.main:hover,button[aria-pressed=true]:hover{background:var(--dark)}
+button.simple{border-color:transparent;padding-inline:.4rem;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px}
+button[aria-current=page]{box-shadow:inset 0 -4px 0 var(--clay);border-radius:0;color:var(--dark)}
+button[aria-current=step]{background:var(--pink);color:var(--dark);box-shadow:inset 4px 0 0 var(--clay)}
+input,textarea,select{border:1px solid #917763;background:white;color:var(--ink);width:100%;display:block;font-weight:normal;margin-top:.3rem}
+textarea{resize:vertical;line-height:1.55;min-height:5.5rem}
+label{display:block;font-weight:700}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;box-shadow:0 0 0 3px white}
+[tabindex="-1"]:focus{outline:none}
+svg{display:block;flex-shrink:0}
+.icon{height:1.25rem;width:1.25rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sr{width:1px;height:1px;position:absolute;clip-path:inset(50%);overflow:hidden}
+.wrap{width:min(92%,1180px);margin-inline:auto}
+.flow>*+*{margin-top:1rem}
+.flow.tight>*+*{margin-top:.5rem}
+.flex,.between,.steps,.row{display:flex;gap:.75rem;align-items:center;flex-wrap:wrap}
+.between,.steps{justify-content:space-between}
+.stack{display:grid;gap:1rem}
+.fill>*{flex:1 1 auto}
+.sub{color:var(--sub)}
+.label{color:var(--clay);font-weight:700}
+.eyebrow{font-size:1rem;color:var(--clay);text-transform:uppercase;letter-spacing:.07em;font-weight:bold;line-height:1.3}
+.line{border-top:1px solid var(--rule);padding-top:1rem}
+header{padding-top:1rem}
+.mast{gap:.9rem}
+.logo{font:700 1.36rem var(--book);letter-spacing:-.025em;color:var(--dark)}
+.logo svg{width:2.05rem;height:2.05rem}
+.progress{display:flex;align-items:center;gap:.75rem;font-weight:bold;color:var(--dark)}
+.track{display:flex;gap:3px;width:clamp(8rem,17vw,14rem)}
+.track i{height:9px;flex:1;background:#dcc7b0}
+.track .full{background:var(--clay)}
+nav{display:flex;gap:1rem;border-bottom:1px solid var(--rule);margin-top:.65rem}
+nav button{border:0;color:var(--ink);background:transparent}
+nav button:last-child{margin-left:auto}
+main{padding-block:1.65rem 2rem}
+.hero{display:grid;align-items:center;grid-template-columns:1fr min(34%,360px);gap:1rem}
+.hero h1{font-size:clamp(2.45rem,5vw,3.7rem);letter-spacing:-.04em}
+.hero h1 em{font-weight:normal;color:var(--clay)}
+.hero svg{width:100%;height:auto}
+.hero .lead{font-size:1.12rem;max-width:46ch}
+.tools{border-block:1px solid var(--rule);padding:.8rem 0;margin-block:1.5rem}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.sheet,.door{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:var(--gap)}
+.door{display:flex;flex-direction:column;gap:.85rem}
+.door.active{border-color:var(--clay);box-shadow:inset 0 4px 0 var(--clay)}
+.door h3{font-weight:700;font-size:1.5rem}
+.door>button{margin-top:auto;align-self:stretch}
+.door .year{color:var(--sub);font-style:italic;line-height:1.35;margin-top:.25rem}
+.tag{display:inline-flex;gap:.4rem;align-items:center;font-weight:bold;color:var(--green)}
+.grid{display:grid;grid-template-columns:1fr 1.2fr;gap:var(--gap);align-items:start}
+.grid>.sheet{padding:clamp(1rem,2vw,1.55rem)}
+.prompt{min-height:6rem}.echo{display:none}
+.steps button{flex:1;padding-inline:.35rem}
+details{border-block:1px solid var(--rule)}
+.pick{display:grid;text-align:left;justify-content:stretch;grid-template-columns:2.6rem 1fr;border:none;border-top:1px solid var(--rule);font-weight:normal;gap:.25rem;align-items:start;border-radius:0;padding:.75rem .3rem}
+.pick b{text-align:center;color:var(--dark)}
+.pickList{display:grid;gap:0;max-height:23rem;overflow-y:auto;padding:.25rem}
+.pick:focus-visible{outline-offset:-3px}
+.switch{display:grid;gap:.55rem;grid-template-columns:1fr 1fr}
+.switch button{padding-inline:.5rem}
+.pair{display:grid;grid-template-columns:1.35fr 1fr;gap:.85rem}
+.notice{padding:.65rem .85rem;border-left:4px solid var(--gold);color:var(--dark);background:var(--pink)}
+.notice:empty{display:none}
+.recipe{position:relative;overflow:hidden}
+.recipe::before{content:"";position:absolute;inset:0 0 auto;height:7px;background:repeating-linear-gradient(90deg,var(--clay) 0 14px,#f3dfce 14px 28px)}
+.recipe textarea{line-height:1.67rem;background:repeating-linear-gradient(to bottom,#fff 0 calc(1.67rem - 1px),#dfd3bf calc(1.67rem - 1px) 1.67rem);background-origin:content-box}
+.excerpts{max-height:38rem;overflow-y:auto;padding:.4rem}
+.excerpts p,.preserve{white-space:pre-wrap}
+.excerpts p{font:1.23rem/1.35 var(--book)}
+.excerpts button{padding-inline:.55rem}
+.timeline{display:grid;gap:1rem;list-style:none}
+.timeline li{display:grid;grid-template-columns:6.7rem auto max-content;gap:1rem;align-items:center}
+.date{font:700 1.45rem/1.14 var(--book);color:var(--clay)}
+footer{padding-block:1.25rem 2rem;border-top:1px solid var(--rule)}
+footer p{max-width:54ch}
+dialog{border:1px solid var(--rule);border-radius:14px;background:var(--card);color:var(--ink);padding:1.5rem;max-width:min(91vw,27rem);max-height:90dvh;margin:auto}
+dialog::backdrop{background:#2c26227d}
+#code{letter-spacing:.23em;font-size:1.35rem}
+@media(max-width:950px){
+.cards{grid-template-columns:1fr 1fr}
+nav{gap:.35rem}nav button{padding-inline:.6rem}
+}
+@media(max-width:815px){
+.echo{display:block;font:1.2rem/1.3 var(--book)}.grid{grid-template-columns:1fr}
+.mast,.logo{gap:.55rem}
+.track{width:min(22vw,8.5rem)}
+nav button{padding-inline:.3rem}
+.timeline li{grid-template-columns:1fr}
+.timeline button{justify-self:start}
+}
+@media(max-width:695px){
+nav{display:grid;grid-template-columns:1fr 1fr;gap:.2rem .45rem;margin-top:.7rem;padding-bottom:.5rem}
+nav button{padding:.45rem .2rem;gap:.4rem;border:1px solid var(--rule);border-radius:6px;color:var(--dark)}
+nav button:last-child{margin:0}
+nav button[aria-current=page]{border-radius:6px;background:var(--dark);color:white;box-shadow:none}
+.cards{grid-template-columns:1fr}
+header{padding-top:.65rem}
+.mast{justify-content:space-between;gap:.4rem}
+.progress{width:100%;justify-content:space-between}
+.track{flex:1;width:auto}
+.hero{grid-template-columns:auto;position:relative}
+.hero h1{font-size:clamp(2.12rem,9.2vw,2.8rem)}
+.hero>svg{position:absolute;right:0;top:1.6rem;width:30%;max-width:8rem;z-index:-1}
+.hero .lead{font-size:1.04rem}
+main{padding-top:1.1rem}
+.flow.heroText>*+*{margin-top:.5rem}
+.tools{display:grid;justify-content:stretch;gap:.55rem;margin-block:1rem}
+.tools button{width:100%}.crumb{display:none}.prompt{min-height:0}
+.tools>.flex{justify-content:space-between;gap:.8rem}.tools>.flex button{width:auto;flex:none;white-space:nowrap;padding-inline:.6rem}.tools>.flex p{flex:1;line-height:1.25}
+.steps{gap:.5rem}
+.steps button{min-width:0}
+.sheet,.door{padding:1rem}
+.pair{grid-template-columns:1fr}
+.excerpts{max-height:none;padding:0}
+}
+@media(max-width:410px){
+nav .icon{display:none}
+.logo{font-size:1.18rem}
+.logo svg{width:1.75rem;height:1.75rem}
+.hero>svg{width:28%;top:2.25rem}
+}
+@media(max-width:358px){
+.hero>svg,.tools .icon{display:none}
+.mast{justify-content:center}
+nav button{font-size:1rem}
+.steps .icon{display:none}
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+<div class="between mast">
+<div class="flex logo">
+<svg viewBox="0 0 44 44" aria-hidden="true" id="char_01">
+<path fill="#9C4A33" d="M3 4Q13 5 17 9Q22 8 27 9Q31 5 41 4L39 17C47 40 28 42 22 42C9 42 -1 34 5 17Z"/>
+<path fill="#F8F1E5" d="M22 16C6 4 2 25 14 28Q22 33 30 28C42 25 38 4 22 16"/>
+<g fill="#2C2622"><circle cx="14.8" cy="20" r="3.6"/><circle cx="29.2" cy="20" r="3.6"/></g>
+<path fill="#A5762F" d="M18.5 24L22 21L25.5 24L22 29Z"/>
+<path d="M15 32l3 3 3-3m2 0 3 3 3-3" fill="none" stroke="#F8F1E5" stroke-width="1.8"/>
+</svg>
+Wren &amp; Reason
+</div>
+<strong class="label">TALK · Volume 04</strong>
+<div id="progress" class="progress" aria-live="polite"></div>
+</div>
+<nav aria-label="Notebook">
+<button data-act="home"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M3 5q4-2 9 1 5-3 9-1v15q-4-2-9 0-5-2-9 0zM12 6v14"/></svg>Doorways</button>
+<button data-act="recipe"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM7 9h10m-10 5h7"/></svg>Recipe Card</button>
+<button data-act="time"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M6 3v4m0 4v4m0 4v2m6-12h9m-9 8h6"/><circle cx="6" cy="9" r="2"/><circle cx="6" cy="17" r="2"/></svg>Timeline</button>
+<button data-act="txt"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download TXT</button>
+</nav>
+</header>
+<div class="wrap"><p id="warning" role="alert" class="notice"></p><p class="sr" aria-live="polite" id="live"></p></div>
+<main class="wrap" id="app" tabindex="-1"></main>
+<footer class="wrap between">
+<div>
+<strong id="state">Notes stay in this browser.</strong>
+<p>No microphone is used. Your TXT file includes private notes. Review it before sharing and keep a copy before clearing your browser.</p>
+</div>
+<button data-act="reset">Reset</button>
+</footer>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<template id="dishArt">
+<svg aria-hidden="true" viewBox="0 0 360 218" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="171" cy="193" rx="150" ry="9" fill="#e8d7bf"/>
+<path d="M56 172q15-17 38-25m-28 16q-8-7-2-21 9 12 2 21m13-10q-2-12 7-18 4 10-7 18" stroke="#6E3324" stroke-width="2"/>
+<g stroke="#9C4A33" stroke-width="3">
+<path d="M105 167q-8 29 15 29h85q21 0 15-29" fill="#9C4A33"/>
+<path d="M47 91q17 98 115 98T277 91" fill="#fffdf8"/>
+<path d="M54 117q110 33 216 0M58 127q108 34 208 0" stroke-width="2.2"/>
+<path d="M76 151q90 26 172 0" stroke-width="2"/>
+<path d="M85 139l5 9 7-6m12 2 5 9 7-6m12 1 6 9 6-8m12 0 6 9 6-9m12 0 6 8 6-9m12-1 7 6 5-9m12-2 7 6 5-9"/>
+<ellipse cx="162" cy="91" rx="115" ry="24" fill="#fffdf8"/>
+<ellipse cx="162" cy="96" rx="99" ry="16" fill="#edc78e" stroke-width="1.8"/>
+</g>
+<path d="M234 105L311 16q4-6-1-10-5-4-10 3l-82 84q-9-3-25 12l-3 4q26 0 44-4z" fill="#b97b44" stroke="#6E3324" stroke-width="2.5"/>
+<path d="M303 13l-81 86m-22 6q12-10 22-5" stroke="#6E3324" stroke-width="1.7"/>
+<path d="M107 76c26-21-30-29 2-54m42 51c-18-20 25-35 1-60m29 58c23-16-10-28 7-45" stroke="#A5762F" stroke-width="3"/>
+<g stroke="#6E3324" stroke-width="2.2">
+<path d="M268 188Q313 162 329 88M303 155q-8-21 6-37 8 16-6 37m14-27q20-7 23-24-21 3-23 24m-32 48q-4-16 8-30 5 16-8 30m13-14q19 1 33-19-16-3-33 19m-20 21q18 7 39-5-12-9-39 5m50-86q-1-23 11-32 5 17-11 32" fill="#e2b970"/>
+<path d="M112 100q-6-13-23-10 8 11 23 10m6-2q3-15 19-12-4 10-19 12m29-4q9-7 19 1-8 6-19-1m-6 9q8-9 20 1-11 6-20-1" fill="#9C4A33"/>
+</g>
+</svg>
+</template>
+<script id="doors" type="application/json">[{"title":"The First Time I Made It","years":"That first try","first":"What was your first job in the making of this dish?","questions":["What did you call the dish back then?","Where were you living when you first made it?","What was going on that day?","How did you come to be in charge of that first job?","Who else was within earshot?","What had you seen someone do on an earlier visit?","Where did you look for directions?","What was the first thing you took out?","What did you need a little more room for?","How did you find your own way to do one step?","What sound from that day comes back to you?","What caught you by surprise as you worked?","Where did you take a break from the work?","How did that first helping taste to you?","What did you want to try again the next time?","What would the other cook recognize about that day?"],"follow":["Where would you put us in the room?","What could you see from there?","How did the day start for you?","What tool did you pick up?","Which part seemed to take the longest?","What small piece of that day would you like to keep?"]},{"title":"Where We Shopped","years":"Shopping day","first":"Where did you go for the one ingredient you wanted most?","questions":["How did you decide when to go?","What went on the list in your own shorthand?","Who usually came along?","What did you pass on the way there?","How could you tell what was in season?","What was your first stop?","What sounds came from the next aisle or row?","What made you stop and take a closer look?","How did you choose one bunch, box, or bag?","What did the seller or grower call it?","What did you learn from somebody else shopping there?","How did the price affect what you took home?","What else found its way into your bag?","What did you tuck into the top of the bag?","Where did you put everything when you got back?","How does the other cook get that ingredient now?"],"follow":["What did you carry to the store or garden?","What color stands out in that place?","Where could you set a bag down?","What could you buy just one of?","How did you get it all home?","What could you smell when you opened the bag?"]},{"title":"Room for the Cutting Board","years":"Before the cooking started","first":"How did you make room to get started?","questions":["What was already on the table?","What had to move out of the way?","Where did you put the ingredients you’d need first?","What could you reach from the cutting board?","Where did the light fall at that hour?","What did you use for a work surface?","How did you keep it steady?","What did you have to hunt for in a drawer?","What sat in the middle for everyone to use?","How could someone else work alongside you?","Where did the peels or scraps go?","What else was happening in that room?","When did you have to stop and clear a space again?","How could you tell whose spot was whose?","What did you like about working there?","How would you lay things out in the other kitchen?"],"follow":["What was right in front of you?","Where was the nearest chair?","What did you keep on a hook?","Which way did the cabinet doors swing?","Where could a helper stand?","What would be the last thing to put away?"]},{"title":"The Measure in My Hand","years":"As the bowl filled","first":"How did you decide how much to put in?","questions":["What did you measure first?","Where did you keep the cup or spoon you used?","What counted as a spoonful in your kitchen?","How full did you fill it?","What did you shake in straight from the box?","How did you keep count when somebody was talking?","What did you add a little at a time?","What change in the mixture made you pause?","How did you judge an amount by touch?","What did a pinch look like in your hand?","Which amount did you always look up?","How did you figure out how much to make for company?","What did you do with the odd half of something?","Whose way of measuring rubbed off on you?","What does the other cook mean by “a little”?","How would you describe one measure on a recipe card?"],"follow":["Which ingredient did you need the least of?","Which container can you picture?","Where was the fill line?","How did you level off the top?","What did you count one by one?","What word would you use for that much?"]},{"title":"What I Used Instead","years":"The day something changed","first":"What went into the dish in place of the usual ingredient?","questions":["What had you planned to use?","When did you realize you wanted a change?","What was on hand that day?","Where did you look for another idea?","Who suggested a possibility you hadn’t thought of?","What made you settle on that particular choice?","How did you get it ready to go in?","How much did you try at first?","What else had to change along with it?","How did it smell as it went in?","What difference could you see on the plate?","Where did you notice the new flavor most?","How did people at the table react to the change?","How did you make it the next time?","What does the other cook use in that spot?","Which version would you put on the card today?"],"follow":["What did you find at the back of the cupboard?","Where did the new ingredient come from?","What color did it add?","How did the texture change?","Who got the first taste?","What might you try on another day?"]},{"title":"The Heat Under the Pan","years":"While the pot was on","first":"What do you picture when you think of that stove?","questions":["Which burner or rack did you favor?","What did you put on to heat first?","How did you set the heat?","What could you hear as the pan warmed up?","What happened when the first ingredient went in?","How did you know when to turn the heat down?","Where did you keep the spoon between stirs?","What sort of lid did you have?","How did you time that first stretch of cooking?","What could you get done while you waited?","When did you want to stay close by?","What else was cooking alongside it?","How did you make room for another pot?","Which smell drifted out of the kitchen?","What ran a little faster or slower in the other kitchen?","What tip about that stove would you pass along?"],"follow":["Where were the knobs or switches?","What did you use to hold the handle?","What sound did the lid make?","Where did the steam go?","How often did you stir or turn it?","What did the kitchen timer sound like?"]},{"title":"How I Knew It Was Ready","years":"The last few minutes","first":"What told you the dish was ready?","questions":["Where did you look for the first sign?","What did the edges look like by then?","How was the middle coming along?","What could you tell from the way it moved?","How did it feel at the end of a spoon?","What sound had changed by that point?","What smell brought someone to the kitchen?","Who showed you what to look for?","What did you do if it needed a little longer?","Which part did you like to taste first?","What was your last little adjustment?","How did you choose a spot to let it sit?","What happened to it as it rested?","When did you call people to the table?","What does the other cook listen or look for?","What would you say after “It’s ready when…”?"],"follow":["What color were you waiting for?","Where would you point if I were beside you?","How did it fall from the spoon?","What did you notice when you lifted the lid?","Who tended to come look with you?","What did you say when it was time to eat?"]},{"title":"The Dish I Served It In","years":"Just before serving","first":"What did you carry to the table that day?","questions":["What did you call the dish you served it in?","Where did you usually keep it?","How did it come to be yours to use?","What made it a good fit for that meal?","What could you see around the rim?","How did it feel in your hands?","What did you put underneath it?","What went into it first?","How did you arrange the food?","What did you add on top at the very end?","Which spoon, fork, or pair of tongs went with it?","How did you get it through the doorway?","Where was there room to set it down?","What other food did you serve in it?","What serving dish does the other cook like to use?","What would you look for in a picture of that dish?"],"follow":["What shape comes to mind?","What was on the bottom?","How deep was it?","What did you use for a cover?","Who made a space for it?","What clinked against the side?"]},{"title":"Who Sat Where","years":"Once everyone sat down","first":"Who was sitting closest to you when you ate?","questions":["Where did you like to sit?","What could you see from your place?","How did people decide where to settle?","Who had a spot they could count on?","What made one seat especially popular?","Where did you find an extra chair?","How did you make room for a late arrival?","What was within easy reach of you?","Who got the first helping?","Which way did the dish go around?","What did you pass to the person beside you?","How could you tell somebody wanted more?","What was going on at the far end of the table?","Who was the last to take a seat?","How did the seats change from one visit to the next?","What would a seat at the other cook’s table be like?"],"follow":["How did that chair feel?","Where was the door from your seat?","Who was just across from you?","What did you have to reach across for?","Who could see out the window?","Where would you put me if I joined you?"]},{"title":"What a Guest Said","years":"Over the first few bites","first":"What did someone say that you still hear in their voice?","questions":["Who was talking when the food came around?","What was the guest doing just before speaking?","What part of the dish caught their eye?","How did they describe the first bite?","What ingredient were they curious about?","What did you tell them about a change you’d made?","How did they take that news?","What other meal did the dish bring to mind for them?","Who spoke up next?","What did the speaker do with their hands?","How did you answer?","What did you notice in the pause afterward?","Which words came up again at another meal?","What would you serve that guest next time?","How does the other cook tell that exchange?","What part of the conversation can we share?"],"follow":["Where was the speaker sitting?","What was on their fork?","How loud was their voice?","Which word sticks with you?","What did the person beside you do?","How would you tell it without quoting anyone?"]},{"title":"In the Other Kitchen","years":"When the recipe traveled","first":"How did the recipe get from one kitchen to the other?","questions":["Who first brought up making it together?","What went along with the directions?","Where did the second cook put the recipe?","What words needed a little explaining?","Which step was easier to show than to describe?","How did the pans in the two kitchens differ?","What ingredient went by a different name?","How did the time of year affect what was available?","What did the second cook change to suit the people there?","What habit from the first kitchen carried over?","When did the two cooks trade jobs?","What did the first cook learn on that visit?","What did a familiar bite taste like in the new place?","How did the first cook hear about that batch?","What would each cook like to borrow from the other?","What makes it the same dish to both of you?"],"follow":["What came in the mail or over the phone?","Where did you set up for a demonstration?","Which part did you do side by side?","What was different about the grocery list?","Who got a sample to take home?","What would you show each other next time?"]},{"title":"A Line for Today’s Table","years":"At the table today","first":"What would you like a guest to read before the first bite?","questions":["What would you call the dish on the card?","How would you describe the dish to a first-time guest?","What detail from the first kitchen belongs in the story?","What would you bring in from the second kitchen?","Which ingredient change still matters to you?","What did a guest say about that ingredient?","How would you put the change and the comment together?","Whose words would you like to read back first?","What sounds most like you when you hear it aloud?","What would you put a little differently?","Where would you let two versions stand side by side?","How would you like your part signed?","What would you prefer to leave off the shared copy?","Who may have a copy of the finished card?","Where would you like to keep your own copy?","What line shall we set beside the dish today?"],"follow":["Which little detail makes you smile?","What comes to mind when you say the dish’s name?","How might the first few words go?","What would you like me to read again?","Which words could we leave out?","What would you like to add in your own hand?"]}]</script>
+<script>
+'use strict';
+
+const $=id=>document.getElementById(id);
+const doors=JSON.parse($('doors').textContent);
+const app=$('app'),modal=$('modal'),key='wren.reason.talk.vol04.notebook.v1';
+const number=i=>String(i+1).padStart(2,'0');
+const safe=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const kitchen=n=>'Kitchen '+('AB'[n]);
+const lineKeys={name:'Name',place:'Place',year:'Year',ingredients:'Ingredients',heat:'Heat',guests:'Guests',line:'One line to keep',permission:'Sharing this line'};
+const recipeKeys={title:'Dish',ingredients:'Ingredients',steps:'Steps',line:'One line to keep'};
+const fresh=()=>({open:false,records:doors.map(()=>({done:false,side:0,q:0,cooks:[{},{}]})),recipe:{}});
+function warning(message){$('warning').textContent=message;$('state').textContent='Save a copy with Download TXT.'}
+let book=fresh(),active=0,screen='home',canSave=true;
+try{
+ const old=localStorage.getItem(key);
+ if(old){
+  const data=JSON.parse(old);
+  if(!Array.isArray(data.records)||data.records.length!==12||!data.records.every(r=>r.cooks?.length===2&&[0,1].includes(r.side)&&Number.isInteger(r.q)&&r.q>=0&&r.q<=22)||!data.recipe)throw Error();
+  book=data;
+ }
+}catch{canSave=false;warning('Saved notes could not be opened. New notes will stay here only until you leave this page.')}
+function save(){
+ if(!canSave)return;
+ try{localStorage.setItem(key,JSON.stringify(book));$('state').textContent='Saved in this browser.';$('warning').textContent=''}
+ catch{warning('This browser could not save your changes. Download a copy before leaving.')}
+}
+function say(msg){$('live').textContent=msg}
+function progress(){
+ const n=book.records.filter(r=>r.done).length;
+ $('progress').innerHTML=`<span>${n} of 12 complete</span><span class="track" aria-hidden="true">${doors.map((d,i)=>`<i class="${i<n?'full':''}"></i>`).join('')}</span>`;
+}
+function paint(where,html,focus=true){
+ screen=where;app.innerHTML=html;
+ document.querySelectorAll('nav button').forEach(el=>{if(el.dataset.act===(where==='interview'?'home':where))el.setAttribute('aria-current','page');else el.removeAttribute('aria-current')});
+ progress();
+ if(focus){app.focus({});window.scrollTo(0,0)}
+}
+function prompts(i){const d=doors[i];return [d.first,...d.questions,...d.follow]}
+function qname(q){return q===0?'The First Question':q<=16?'Question '+q:'Follow-up '+(q-16)}
+function has(c){return Object.entries(c).some(([k,value])=>k!=='permission'&&value.trim())}
+const lock=`<svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3M12 15v2"/></svg>`;
+function home(focus=true){
+ const list=doors.map((d,i)=>{
+  const r=book.records[i],allowed=!i||book.open;
+  return `<article class="door ${allowed?'active':''}">
+  <div class="between"><b class="label">Doorway ${number(i)}</b>${r.done?'<span class="tag">✓ Complete</span>':r.cooks.some(has)?'<span class="tag">In progress</span>':''}</div>
+  <div><h3>${safe(d.title)}</h3><p class="year">${safe(d.years)}</p></div>
+  <p>${safe(d.first)}</p>
+  <button data-act="open" data-i="${i}" class="${allowed?'main':''}" aria-label="${allowed?'Open doorway':'Locked · Unlock doorway'} ${number(i)}">${allowed?'Open doorway <span aria-hidden="true">→</span>':lock+' Locked · Enter code'}</button>
+  </article>`;
+ }).join('');
+ paint('home',`<div class="hero">
+ <div class="flow heroText">
+ <div class="eyebrow">Interview Recorder</div>
+ <h1>One Recipe,<br><em>Two Kitchens</em></h1>
+ <p class="lead">Ask two cooks about the same dish. Save a detail from each kitchen, then write a recipe card together.</p>
+ </div>${$('dishArt').innerHTML}</div>
+ <div class="between tools">
+ <h2>Doorways</h2>
+ ${book.open?'<strong class="tag">All 12 doorways open</strong>':`<button class="main" data-act="open" data-i="0">Try doorway 01 →</button><div class="flex"><p>Book code on page 182</p><button data-act="unlock">${lock} Unlock all</button></div>`}
+ </div>
+ <section aria-label="Twelve interviews" class="cards">${list}</section>`,focus);
+}
+function popup(title,body,first){
+ modal.innerHTML=`<div class="flow"><h2 id="modalTitle">${title}</h2>${body}</div>`;
+ modal.showModal();$(first).focus();
+}
+function unlock(i){
+ popup('Open all 12 doorways',`<p id="hint">Use the four-digit code on page 182 of <em>One Recipe, Two Kitchens</em>.</p>
+ <label>Book code<input id="code" type="text" autocomplete="off" inputmode="numeric" aria-describedby="hint error"></label>
+ <p role="alert" class="notice" id="error"></p>
+ <div class="flex"><button class="main" id="apply" data-act="apply" data-i="${i}">Unlock all</button><button data-act="close">Cancel</button></div>`,'code');
+ $('code').onkeydown=e=>{if(e.key==='Enter')$('apply').click()};
+}
+function apply(i){
+ if($('code').value.trim()!=='6104'){
+  $('code').setAttribute('aria-invalid','true');$('error').textContent='That code didn’t match. Check the four digits on page 182 and try again.';$('code').focus();$('code').select();return;
+ }
+ book.open=true;save();modal.close();if(i<0)home();else interview(i);
+ say('All 12 doorways are open.');
+}
+function field(k,name,obj,rows=0,extra=''){
+ const open=rows?`<textarea rows="${rows}" `:'<input type="text" ';
+ return `<label>${safe(name)}${open}autocomplete="off" id="f-${k}" data-field="${k}" ${extra}${rows?`>${safe(obj[k])}</textarea>`:` value="${safe(obj[k])}">`}</label>`;
+}
+function chooseQuestion(y){
+ const r=book.records[active];r.q=y;save();
+ showQuestion();showNotes();
+ $('currentQuestion').focus();
+}
+function showQuestion(){
+ const r=book.records[active],q=r.q,qs=prompts(active);
+ const choices=qs.map((p,j)=>`<button data-act="ask" data-i="${j}" class="pick" ${j===q?'aria-current="step"':''}><b>${!j?'Start':j<=16?j:'F'+(j-16)}</b><span>${safe(p)}</span></button>`).join('');
+ $('questions').innerHTML=`<div class="between"><h2 id="questionTitle">Questions</h2><span class="sub">${q+1} of 23</span></div>
+ <div tabindex="-1" id="currentQuestion" class="flow tight"><b class="label">${qname(q)}</b><blockquote class="prompt">${safe(qs[q])}</blockquote></div>
+ <p class="sub">Take your time. If you'd rather skip this one, that's fine.</p>
+ <div class="steps">
+ ${q?'<button data-act="ask" data-i="'+(q-1)+'">Previous</button>':''}
+ ${q<22?'<button class="main" data-act="ask" data-i="'+(q+1)+'">Next question</button>':'<button data-act="ask" data-i="0">First question</button>'}
+ </div>
+ <details><summary>View all questions</summary><p class="sub">One opening, 16 questions and 6 follow-ups (F1–F6). Pick any one.</p>
+ <div class="pickList">${choices}</div></details>
+ <button data-act="notes" class="simple">Go to listening notes</button>`;
+}
+function showNotes(){
+ const r=book.records[active],c=r.cooks[r.side];
+ $('notes').innerHTML=`<div class="between"><h2 id="listenTitle">Listening notes</h2><button class="simple" data-act="backQ">Back to question</button></div>
+ <p class="sub">Choose the cook who’s speaking. Every field is optional.</p>
+ <div class="switch" role="group" aria-label="Choose a kitchen">${r.cooks.map((x,i)=>`<button data-act="side" data-i="${i}" aria-pressed="${r.side===i}">${kitchen(i)}</button>`).join('')}</div>
+ <p class="echo">${safe(prompts(active)[r.q])}</p>
+ ${field('q'+r.q,'Answer · '+qname(r.q),c,4)}
+ <div class="pair">${field('name','Name',c)}${field('year','Year',c,0,'inputmode="numeric"')}</div>
+ ${field('place','Place',c)}
+ ${field('ingredients','Ingredients',c,2)}
+ ${field('heat','Heat',c,2)}
+ ${field('guests','Guests',c,2)}
+ ${field('line','One line to keep',c,3)}
+ <label>Sharing this line<select data-field="permission" id="f-permission">
+ ${['Ask first','Keep private','Agreed to share'].map(x=>`<option ${c.permission===x?'selected':''}>${x}</option>`).join('')}
+ </select></label>
+ <p class="sub">Read the line back. Get the cook’s permission before adding it to the recipe card. Your TXT file includes private notes.</p>`;
+}
+function interview(i,side){
+ if(i>0&&!book.open){unlock(i);return}
+ active=i;
+ const d=doors[i],r=book.records[i];
+ if(side===0||side===1){r.side=side;save()}
+ paint('interview',`<section class="flow">
+ <div class="between"><strong class="label">Doorway ${number(i)} · ${safe(d.years)}</strong><button class="simple crumb" data-act="home">All doorways</button></div>
+ <h1>${safe(d.title)}</h1>
+ <div class="grid"><section id="questions" class="sheet flow" aria-labelledby="questionTitle"></section>
+ <section id="notes" class="sheet flow" aria-labelledby="listenTitle"></section></div>
+ <div class="between line">
+ <button data-act="done" id="done" class="main">${r.done?'✓ Complete · Undo':'Mark complete'}</button>
+ <button data-act="home">All doorways</button>
+ ${i<11?`<button data-act="open" data-i="${i+1}">Next doorway →</button>`:'<button data-act="recipe">Recipe Card</button>'}
+ </div></section>`);
+ showQuestion();showNotes();
+}
+function entries(){
+ const rows=[];
+ book.records.forEach((r,i)=>r.cooks.forEach((c,n)=>{
+  if(!has(c))return;
+  const date=c.year?.match(/\b\d{4}/);
+  rows.push({i,n,c,year:date?Number(date[0]):Infinity});
+ }));
+ return rows;
+}
+function sorted(){return entries().sort((a,b)=>a.year-b.year||a.i-b.i||a.n-b.n)}
+function timeline(){
+ const items=sorted().map(({i,n,c})=>`<li class="sheet"><div class="date">${safe(c.year?.trim()||'Undated')}</div>
+ <div class="flow tight"><div class="label">Doorway ${number(i)} · ${kitchen(n)}</div>
+ <h3>${safe([c.name,c.place].filter(x=>x?.trim()).join(' · ')||doors[i].title)}</h3>
+ ${c.line?.trim()?`<p class="preserve">${safe(c.line)}</p>`:''}</div>
+ <button data-act="open" data-i="${i}" data-side="${n}">Edit notes</button></li>`).join('');
+ paint('time',`<section class="flow"><h1>Timeline</h1><p>Each kitchen gets a place on the timeline. Notes with no four-digit year come last.</p>
+ ${items?`<ol class="timeline">${items}</ol>`:`<div class="sheet flow"><h2>When was the first meal?</h2><p>Add a year or place in Listening notes to start your timeline.</p><button class="main" data-act="open" data-i="0">Open doorway 01</button></div>`}
+ <button data-act="home">All doorways</button></section>`);
+}
+function recipe(){
+ const e=entries(),rc=book.recipe;
+ let excerpts='';
+ e.forEach(({i,n,c})=>{
+  for(const k of ['ingredients','heat',...prompts(i).map((p,j)=>'q'+j),'guests','line']){
+   if(!c[k]?.trim()||(k==='line'&&c.permission!=='Agreed to share'))continue;
+   const label=lineKeys[k]||qname(Number(k.slice(1)));
+   const to=k==='ingredients'?'ingredients':k==='line'?'line':'steps';
+   excerpts+=`<div class="line flow tight">
+   <h4 class="label">${number(i)} · ${kitchen(n)} · ${label}</h4>
+   <p>${safe(c[k])}</p><button data-act="copy" data-i="${i}" data-side="${n}" data-from="${k}" data-to="${to}">Add to ${to}</button>
+   </div>`;
+  }
+ });
+ paint('recipe',`<section class="flow"><h1>Recipe Card</h1>
+ <p>Write the recipe as you heard it. Choose a note to add to the card, then edit the wording together.</p>
+ <div class="grid">
+ <section class="sheet recipe flow"><h2>Our dish</h2>
+ ${field('title','Dish',rc)}
+ ${field('ingredients','Ingredients',rc,4)}
+ ${field('steps','Steps',rc,5)}
+ ${field('line','One line to keep',rc,3)}
+ <button class="main" data-act="txt">Download TXT</button></section>
+ <section class="sheet flow"><h2>From the interviews</h2>
+ <p class="sub">A cook’s closing line appears here only after you choose “Agreed to share.” Review any other notes with the cook first.</p>
+ ${excerpts?`<div class="excerpts flow">${excerpts}</div>`:'<p>Add a note about ingredients or heat to see it here.</p>'}
+ <button data-act="home">All doorways</button></section></div></section>`);
+}
+function addNote(b){
+ const {i,side,from,to}=b.dataset,text=book.records[i].cooks[side][from].trim();
+ const el=$('f-'+to),old=el.value.trimEnd();
+ const next=old?old+'\n'+text:text;
+ el.value=next;book.recipe[to]=next;save();
+ el.focus();el.setSelectionRange(next.length,next.length);say('Note added to '+to+'.');
+}
+function txt(){
+ const e=entries(),labels=Object.entries(recipeKeys).filter(([k])=>book.recipe[k]?.trim());
+ if(!e.length&&!labels.length){
+  popup('No notes yet','<p>Write a note or start your recipe card to make a text file.</p><button id="ok" data-act="close">Back</button>','ok');return;
+ }
+ const parts=['One Recipe, Two Kitchens','TALK · Volume 04 | Wren & Reason'];
+ if(labels.length)parts.push('','RECIPE CARD',...labels.map(([k,name])=>name+': '+book.recipe[k].trim()));
+ if(e.length){
+  parts.push('','TIMELINE');
+  for(const {i,n,c} of sorted())parts.push([c.year,c.place,c.name,kitchen(n),'Doorway '+number(i),doors[i].title].filter(x=>x?.trim()).map(x=>x.trim()).join(' · '));
+  parts.push('','INTERVIEW NOTES');
+  for(const {i,n,c} of e){
+   parts.push('','Doorway '+number(i)+' · '+doors[i].title+' · '+kitchen(n));
+   for(const [k,label] of Object.entries(lineKeys)){
+    if(k==='permission'){if(c.line?.trim())parts.push(label+': '+(c.permission||'Ask first'));continue}
+    if(c[k]?.trim())parts.push(label+': '+c[k].trim());
+   }
+   prompts(i).forEach((q,j)=>{if(c['q'+j]?.trim())parts.push(qname(j)+' · '+q,c['q'+j].trim())});
+  }
+ }
+ const blob=new Blob([parts.join('\n')+'\n'],{type:'text/plain;charset=utf-8'});
+ const link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download='One-Recipe-Two-Kitchens.txt';
+ document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),30000);
+ say('Text file prepared. It includes private notes. Read it before sharing.');
+}
+function reset(){
+ popup('Reset this notebook?',`<p>This erases all your notes, recipe card and progress in this browser. You’ll need the book code to open all the doorways again.</p><div class="flex"><button id="keep" data-act="close">Keep notes</button><button class="main" data-act="erase">Erase and reset</button></div>`,'keep');
+}
+document.addEventListener('input',e=>{
+ const k=e.target.dataset.field;if(!k)return;
+ const r=book.records[active],obj=screen==='recipe'?book.recipe:r.cooks[r.side];
+ obj[k]=e.target.value;
+ if(k==='line'&&obj.permission==='Agreed to share'){obj.permission='Ask first';$('f-permission').value='Ask first';say('Please confirm the new wording with the cook.')}
+ save();
+});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-act]');if(!b)return;
+ const i=Number(b.dataset.i),n=Number(b.dataset.side),r=book.records[active];
+ switch(b.dataset.act){
+  case 'home':home();break;
+  case 'unlock':unlock(-1);break;
+  case 'apply':apply(i);break;
+  case 'close':modal.close();break;
+  case 'open':interview(i,n);break;
+  case 'ask':chooseQuestion(i);break;
+  case 'notes':$('f-q'+r.q).focus();break;
+  case 'backQ':$('currentQuestion').focus();break;
+  case 'side':r.side=i;save();showNotes();document.querySelector('[data-act="side"][aria-pressed=true]').focus();say(kitchen(i)+' selected.');break;
+  case 'done':r.done=!r.done;save();progress();b.textContent=r.done?'✓ Complete · Undo':'Mark complete';say(r.done?'Doorway complete.':'Doorway reopened.');break;
+  case 'recipe':recipe();break;
+  case 'copy':addNote(b);break;
+  case 'time':timeline();break;
+  case 'txt':txt();break;
+  case 'reset':reset();break;
+  case 'erase':
+   try{localStorage.removeItem(key);canSave=true;$('warning').textContent='';$('state').textContent='Notes stay in this browser.'}
+   catch{warning('The saved copy could not be erased. Check browser storage.')}
+   book=fresh();modal.close();home();say('Notebook reset.');break;
+ }
+});
+home(false);
+</script>
+</body>
+</html>
