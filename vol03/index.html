@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; font-src 'none'; frame-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#F8F1E5">
+<link rel="icon" href="data:,">
+<title>The Work My Hands Remember | Interview Recorder · TALK · Volume 03</title>
+<style>
+:root{--clay:#9C4A33;--deep:#6E3324;--paper:#F8F1E5;--sheet:#FFFCF6;--gold:#A5762F;--ink:#2C2622;--muted:#655346;--line:#C9B39C;--serif:Georgia,Cambria,"Times New Roman",serif;--step:clamp(1rem,2.6vw,2rem);font:112.5%/1.52 "Trebuchet MS",Arial,sans-serif;color:var(--ink);background:var(--paper);scroll-padding-block:1rem}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,dl,dd,ol,blockquote{margin:0}
+body{border-top:5px solid var(--clay);overflow-wrap:anywhere}
+header,main,footer,#status,.saving{width:min(1180px,93%);margin:auto}
+h1,h2,h3,.serif,blockquote{font-family:var(--serif);line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(2rem,4.8vw,3.4rem);letter-spacing:-.035em}
+h2{font-size:clamp(1.65rem,2.8vw,2rem);letter-spacing:-.02em}
+h3{font-size:1.47rem}
+p+p{margin-top:.6rem}
+.muted,.hint,.save{color:var(--muted)}
+.eyebrow{font-size:1rem;font-weight:bold;letter-spacing:.065em;text-transform:uppercase;color:var(--deep)}
+em{font-family:var(--serif);font-size:1.16em}
+button,summary,input,textarea{font:inherit;color:inherit;border-radius:.45rem;line-height:1.38}
+button,summary{cursor:pointer;display:inline-flex;justify-content:center;align-items:center;text-align:center;gap:.46rem;background:var(--sheet);color:var(--deep);border:1.5px solid var(--clay);font-weight:bold;padding:.6rem .95rem;min-width:52px;min-height:54px}
+button:hover,summary:hover{background:#F0E5D4}
+button.main,button[aria-current="page"]{background:var(--clay);color:white;border-color:var(--clay)}
+button.main:hover,button[aria-current="page"]:hover{background:var(--deep);border-color:var(--deep)}
+button.plain{background:transparent;border-color:transparent;text-decoration:underline;text-underline-offset:.18em}
+button.plain:hover{background:var(--sheet)}
+input,textarea{display:block;background:white;width:100%;font-size:1.12rem;padding:.52rem .65rem;border:1.5px solid var(--muted);min-height:54px;min-width:0}
+textarea{resize:vertical;line-height:1.5}
+label{display:block;font-weight:bold;margin-bottom:.28rem}
+label .hint{font-weight:normal}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px white}
+h1[tabindex]:focus,h2[tabindex]:focus{outline:none;box-shadow:none}
+[hidden]{display:none!important}
+svg{flex-shrink:0;display:block}
+.row,.brand,nav,.actions,.bar,.pair,.marks{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.row,.bar{justify-content:space-between}
+header{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem;justify-content:space-between;padding:.95rem 0}
+.brand{font-size:1.33rem;font-family:var(--serif);font-weight:bold;line-height:1.15;color:var(--deep)}
+.brand span{font:700 1rem/1.2 "Trebuchet MS",Arial,sans-serif;padding-left:.85rem;margin-left:.25rem;border-left:1px solid var(--gold);color:var(--muted)}
+nav{gap:.4rem}
+nav button{background:transparent;border-color:transparent;padding-inline:.8rem}
+#export{border-color:var(--clay)}
+#status:not(:empty),.saving:not(:empty),.warn{background:var(--sheet);color:var(--deep);font-weight:bold;margin-bottom:.9rem;padding:.65rem .9rem;border-left:5px solid var(--clay)}
+.hero{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;padding:clamp(1.25rem,3vw,2.7rem);background:var(--deep);color:var(--sheet);border-radius:.35rem;overflow:hidden}
+.hero .eyebrow{color:#FFDEAA;margin-bottom:.45rem;display:flex;align-items:center;gap:.7rem}
+.hero .eyebrow:before{content:"";height:2px;width:2.6rem;background:#F4C07C}
+.hero p:last-child{margin-top:.8rem;max-width:55ch;font-size:1.1rem;line-height:1.38}
+.hero h1{font-weight:normal;font-size:clamp(2.25rem,5vw,3.55rem)}
+.hero svg{width:34%;max-width:400px;color:#FBE1AF}
+.hero .intro{max-width:65%}
+.bar{margin:1.25rem 0 1rem;gap:1rem}
+.meter{width:min(20rem,100%);flex:auto;max-width:25rem}
+.marks{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin-top:.38rem}
+.marks i{background:#D8C7AE;height:9px;border-radius:2px}
+.marks i.done{background:var(--clay)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.05rem}
+.card,.sheet,.panel,.event{background:var(--sheet);border:1px solid var(--line);border-radius:.5rem;padding:1.3rem}
+.card{display:flex;flex-direction:column;border-top:4px solid var(--gold);gap:.47rem;box-shadow:0 3px 0 #6e33240a}
+.card.started{border-top-color:var(--clay)}
+.card .row{font-weight:bold;color:var(--deep);gap:.18rem}
+.state{display:inline-flex;align-items:center;gap:.36rem;color:var(--muted)}
+.card h2{font-size:1.56rem}
+.card blockquote{font-size:1.29rem;line-height:1.28;text-wrap:pretty;margin:.28rem 0 .75rem}
+.card button{align-self:stretch;margin-top:auto}
+footer{border-top:1px solid var(--line);margin-top:2rem;padding:1.3rem 0 2rem;color:var(--muted);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+footer p{max-width:63ch}
+footer strong{color:var(--ink)}
+footer .credit{margin-top:.6rem}
+dialog{background:var(--sheet);color:var(--ink);border:2px solid var(--clay);padding:1.5rem;width:min(92%,29rem);border-radius:.65rem}
+dialog::backdrop{background:#2c26229e}
+dialog h2,dialog p:not(:empty),dialog input{margin-bottom:.85rem}
+dialog .actions{margin-top:1rem}
+dialog .actions button{flex:auto}
+#pin{letter-spacing:.15em;font-size:1.4rem}
+.overline{border-top:1px solid var(--line);padding-top:1.1rem}
+.chapter h1{margin:.35rem 0 .45rem;color:var(--deep)}
+.chapter .row{margin-bottom:.25rem}
+.chapter .actions,.timeline .actions{margin:1rem 0}
+.spread{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:1.2rem;margin-top:1.3rem}
+.sheet,.panel{padding:var(--step)}
+.sheet h2,.panel h2{margin-bottom:.7rem}
+.lead{font-size:1.53rem;line-height:1.25;margin:.7rem 0;color:var(--deep);text-wrap:pretty}
+.opening{border-left:4px solid var(--gold);padding-left:.92rem;margin:1.3rem 0}
+.summary{margin-top:1.2rem}
+summary{display:flex;justify-content:space-between;width:100%;text-align:left;list-style:none;background:var(--paper)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:1.35rem;line-height:1}
+details[open]>summary:after{content:"−"}
+ol{padding:0;list-style:none}
+li{margin:1rem 0;padding-bottom:1rem;border-bottom:1px solid var(--line)}
+.ask{display:flex;gap:.65rem;align-items:start}
+.ask span{font-weight:bold;color:var(--deep);font-variant-numeric:tabular-nums;line-height:1.62}
+.ask p{font-family:var(--serif);font-size:1.27rem;line-height:1.34}
+.answer{margin-top:.32rem}
+.answer summary{justify-content:flex-start;width:fit-content;background:none;border:none;gap:.4rem;text-decoration:underline;text-underline-offset:.18em;padding-inline:.18rem}
+.answer summary:after{order:-1}
+.answer[open] label{margin-top:.2rem}
+.field{margin-top:1.1rem}
+.pair{gap:.85rem;align-items:start}
+.pair>div{min-width:0;flex:1}
+.field .hint{display:block}
+.panel .actions{margin-top:1.3rem}
+.panel .actions button{width:100%}
+.save{min-height:1.6rem;margin-top:.85rem}
+.notes-header{padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+.timeline h1{margin:.5rem 0 .7rem;color:var(--deep)}
+.timeline>p{max-width:65ch}
+.line{max-width:52rem;padding-left:1.4rem;border-left:2px solid var(--gold);margin:1.6rem 0 1rem .5rem}
+.event{position:relative;margin-top:1.25rem}
+.event:before{content:"";position:absolute;left:calc(-1.4rem - 11px);top:1.65rem;width:13px;height:13px;border-radius:50%;background:var(--clay);border:3px solid var(--paper)}
+.year{font-size:1.3rem;font-weight:bold;color:var(--deep)}
+.event h2{font-size:1.55rem;margin:.3rem 0 .7rem}
+.event dl{display:grid;grid-template-columns:auto 1fr;gap:.28rem .85rem}
+dt{font-weight:bold}
+dd{min-width:0;white-space:pre-wrap}
+.event blockquote{font-size:1.3rem;line-height:1.35;color:var(--deep);margin:.7rem 0;white-space:pre-wrap}
+.event button{margin-top:.85rem}
+@media(max-width:1100px){
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ header{justify-content:center}
+ nav{width:100%;justify-content:center;border-top:1px solid var(--line);padding-top:.6rem}
+}
+@media(max-width:850px){
+ .spread{grid-template-columns:minmax(0,1fr)}
+ .hero .intro{max-width:100%}
+ .hero svg{position:absolute;right:1.3rem;top:1rem;width:6rem}
+ .hero .eyebrow{margin-bottom:1.8rem}
+ .card{padding:1rem}
+ .bar{gap:.55rem}
+ .bar .actions{flex:auto}
+ .bar .actions button{flex:auto}
+}
+@media(max-width:640px){
+ .cards{grid-template-columns:minmax(0,1fr);gap:.9rem}
+ header{padding:.55rem 0;gap:.4rem}
+ .brand{width:100%;justify-content:center;gap:.27rem;font-size:1.06rem}
+ .brand img{width:1.9rem;height:1.9rem}
+ .brand span{font-size:1rem;padding-left:.4rem;margin-left:0}
+ nav{gap:.18rem;display:grid;grid-template-columns:1fr 1fr 1fr}
+ nav button{padding:.38rem .18rem;font-size:1rem;line-height:1.15;min-width:0}
+ nav svg{display:none}
+ .hero{padding:1.05rem}
+ .hero .eyebrow{letter-spacing:.035em;margin-bottom:.85rem}
+ .hero .eyebrow:before{display:none}
+ .hero svg{width:4rem;top:.65rem;right:.7rem}
+ .hero h1{font-size:clamp(1.88rem,8.5vw,2.5rem)}
+ .hero p:last-child{font-size:1rem;margin-top:.6rem}
+ .bar{margin:.9rem 0}
+ .meter{max-width:100%;width:auto}
+ .bar .actions{width:auto;flex:initial}
+ .bar .actions button{padding-inline:.55rem}
+ .card blockquote{margin-bottom:.55rem}
+ .pair{display:block}
+ .chapter .actions button,.timeline .actions button{flex:auto}
+ .actions{gap:.5rem}
+ .sheet,.panel,.event{padding:.95rem}
+ .line{padding-left:.95rem}
+ .event:before{left:calc(-.95rem - 11px)}
+ .event dl{display:block}
+ .event dt{margin-top:.55rem}
+}
+@media(max-width:370px){
+ .hero svg{display:none}
+ .brand{flex-wrap:wrap}
+ nav{grid-template-columns:1fr 1fr}
+ nav button:last-child{grid-column:1/-1}
+}
+@media(forced-colors:active){
+ button[aria-current="page"]{outline:2px solid currentColor}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand">
+  <img width="46" height="46" style="mix-blend-mode:multiply" alt="" src="data:image/png;base64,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">
+  Wren &amp; Reason <span>TALK · Volume 03</span>
+ </div>
+ <nav aria-label="Interview tools">
+  <button id="home">Doorways</button>
+  <button id="timeline" aria-label="Handwork Timeline">Handwork Timeline</button>
+  <button id="export"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v14m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Download TXT</button>
+ </nav>
+</header>
+<div class="saving" role="alert" id="warning"></div>
+<p id="status" role="status" aria-live="polite"></p>
+<main id="view"></main>
+<noscript>Turn on JavaScript in your browser to open the Interview Recorder.</noscript>
+<footer>
+ <div><p><strong>Keep your notes private.</strong> Ask before you write or share. Anyone using this browser profile may see saved notes. Download a copy before you clear your browser data.</p>
+ <p class="credit">Eunju Song &nbsp;·&nbsp; Wren &amp; Reason</p></div>
+ <button class="plain" id="reset">Reset</button>
+</footer>
+<dialog aria-labelledby="unlockTitle" id="unlock">
+ <h2 id="unlockTitle">Open all 12 doorways</h2>
+ <p id="bookHint">Find the four-digit code on the Digital Companion page of your TALK book, page 182.</p>
+ <label for="pin">Book code</label>
+ <input id="pin" type="text" inputmode="numeric" autocomplete="off" autocapitalize="off" maxlength="8" aria-describedby="bookHint badpin">
+ <p id="badpin" role="alert"></p>
+ <div class="actions"><button id="check" class="main">Unlock all</button><button data-close>Cancel</button></div>
+</dialog>
+<dialog aria-labelledby="clearTitle" id="clear">
+ <h2 id="clearTitle">Erase this volume?</h2>
+ <p>This removes the notes, timeline and progress for Volume 03 in this browser. Doorways 02–12 will lock again. Files you downloaded will stay on your device.</p>
+ <p>Choose Cancel if you want to download a copy first.</p>
+ <div class="actions"><button data-close autofocus>Cancel</button><button id="erase" class="main">Erase notes and reset</button></div>
+</dialog>
+<template id="banner">
+ <section class="hero">
+  <div class="intro">
+   <p class="eyebrow">Interview Recorder</p>
+   <h1 tabindex="-1">The Work My Hands Remember</h1>
+   <p>Pick a question. Listen for a detail only the maker would know. With permission, type it here in their words.</p>
+  </div>
+  <svg viewBox="0 0 360 174" aria-hidden="true" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+   <path d="M20 155h304m-286 6h167m44 0h57M45 149 17 137l2-14q29 1 45-12h81l51-8h41q22 7 48 7h23l17 9 2 21-35 9Z"/>
+   <path d="M19 123q50 6 93 1l67-8h65q18 7 41 6l40-3M17 135q155 12 310-1M49 123l17-8h54m159 2h23"/>
+   <path d="M65 111q18-8 7-21C46 56 118 49 108 85q-21 16 2 26M77 96h21m-31 9h39M71 81q-1-12 17-14M72 83l7 8m-2-10 6 9m-1-10 5 9m-1-10 5 9"/>
+   <path d="m139 110 57-73 18 11-46 59m-10-10 43-55m-54 65 37-47m-2 43 32-42 8 6-27 36M211 65l-15-10m-30 29 16 11m39-37 9 6 4-6-10-6Z"/>
+   <path d="M237 103q22-11 12-41-2-14-18-23-9-6-2-13 4-5 16 0 20 9 34-4 13-13 28-5 4 3 1 8-35 23-23 56 3 10 19 16l4 13"/>
+   <path d="M234 31q10 7 21 6 16 0 25-6-31 54-1 72m17-84q-35 31-19 73l10 9m-28-50 12-14m-11 21 7-9m-5 15 5-7m-5 14 4-6m-5 14 7-7m-7 14 6-8m-8 15 8-9m-13 16 15-10m-6 11 8-6"/>
+   <path d="M138 110q-9-15-20-24-16-14-5-32 9-15 22-7 10 8 5 18-4 8-13 5-7-3-3-10M149 99q-5-14-19-23M34 98q-22-23-9-41 12-15 25-6 8 7 1 15-6 7-11-2" stroke-width="2"/>
+   <path d="M32 129h19m9 1h8m95-4h42m-19 5h34m35-2h38m-178 14H78m185 0h-29" stroke-width="1.5"/>
+  </svg>
+ </section>
+</template>
+<script id="doors" type="application/json">[{"title":"The First Tool I Held","period":"When I was learning","first":"Which tool do you remember holding for the first time?","q":["Where did you find it that day?","What did you call it back then?","Who else knew just where to look for it?","What job were you hoping to do?","What made you reach for that particular tool?","How much room did it take up in your palm?","Where did you put your thumb at first?","How did the weight shift when you lifted it?","What part of it felt different than you expected?","What had you seen someone else do with it?","How did you try that move yourself?","What happened on your very first try?","Which part of your grip did you change?","What small job gave you a chance to practice?","How could you pick that tool out of a whole box?","What would you tell someone holding it for the first time?"],"follow":["What color comes to mind?","Where was it worn smooth?","What was right beside it?","What sound did it make when you set it down?","How would you describe its shape over the phone?","What else did you put it to work on?"],"revisit":["What did that tool look like after a season of use?","Who got to try it after you?"]},{"title":"A Place to Work","period":"Before the job began","first":"How did you make room for the work you wanted to do?","q":["What did you have to move out of the way?","Where did the best light come from?","What did you put down to protect the surface?","Which spot did you claim for yourself?","How high was the work in relation to your elbows?","What went within easy reach?","Where did you set the things that liked to roll away?","How did you give a big piece room to spread out?","What part of the setup changed with the weather?","Who else used that space during the day?","How did you know when someone needed to get by?","What could you hear from the next room or down the road?","Where did you put work that had to sit awhile?","What small change made the space more comfortable?","Which part of that setup would you carry to a new place?","What could a visitor tell about you from that spot?"],"follow":["What was under your feet?","What could you see beyond the work surface?","Where did the shadows fall?","What hung above the work?","What did you use for a seat?","What did you see when you looked up?"],"revisit":["What did you borrow from another room to set up shop?","How did that space look on a day you had company?"]},{"title":"Reading the Material","period":"Before I started shaping it","first":"What could you tell about your material just by touching it?","q":["What did you have in front of you that day?","How did you usually get hold of it?","Which part caught your eye first?","How did you decide which side to use?","What did the edges tell you about the middle?","How did the weight compare with what you were used to?","Where did you feel a change in texture?","How did it respond to a little pressure?","What happened when you let go?","What difference did the temperature make?","How did you tell when it was ready to work with?","What made you set some of it aside?","How did you choose a piece for a trial run?","Which part called for a lighter touch?","How did this batch change your plans?","What would you invite a newcomer to feel for?"],"follow":["What would you call that shade?","What smell went with it?","How much would fit in one hand?","What did the surface remind you of?","Where did it give a little?","How was it different the next morning?"],"revisit":["What did you learn to notice only after many tries?","How would you describe an especially good batch?"]},{"title":"The First Mark","period":"As the work took shape","first":"How did you decide exactly where to begin?","q":["What did you want that first mark to guide?","What did you use as a starting point?","How did you figure out how much room to leave?","What served as a measure when you had no ruler handy?","Which way did you turn the piece to get a better look?","Where did you rest your arm?","What did you use to make the mark?","How much pressure did it take to leave a trace?","What did the surface look like afterward?","How did you check the spacing from a few steps back?","What could you still adjust at that point?","How did you carry that mark around a corner or a curve?","What helped you put the next mark in the right place?","Which marks were meant to disappear?","What part of that first decision shows in the finished work?","How would you talk someone through the very first step?"],"follow":["What was nearest the starting spot?","How wide was the line or dent?","Which way did your hand travel?","How easy was it to see in that light?","How far apart were the first two marks?","What did you do with the space left over?"],"revisit":["Where would you look for a trace of that first mark now?","What other job did you lay out the same way?"]},{"title":"Finding a Rhythm","period":"Once I got going","first":"What motion could you settle into for a good long while?","q":["How would you describe one round of that motion?","Where did your hand end up each time?","How did you get back to the starting position?","Which part went by in a flash?","Where was there a little pause?","How did your shoulders move along with your hands?","What set the pace at first?","What words went through your head as you worked?","How did you keep track of how much you’d done?","What changed when somebody joined in?","How could you tell you were going a little too fast?","Where did you slow down on purpose?","What made a good stopping place for a break?","How did you find your place again afterward?","What could you see piling up as you went?","How did the last few turns feel different from the first?"],"follow":["How would you tap out the beat?","What was the shortest part of the move?","Which way did your wrist turn?","What did you count in bunches?","Where did the finished ones go?","What tune comes to mind as you think about it?"],"revisit":["How did a fresh batch change your pace?","What would a person watching from across the room see?"]},{"title":"The Other Hand","period":"While I steadied the work","first":"What kept your work from slipping away from you?","q":["Which part of the job needed the most support?","What tended to shift when you got going?","Where did you want the piece to stay put?","How did you get a good hold on it?","What did you brace it against?","How did you keep a firm grip without leaving a dent?","Where did you feel the pull of the material?","What was the smallest adjustment you made?","How did you know when to ease up?","What did you have to let slide a little?","How did you turn the work without losing your place?","What did you use when you needed an extra hand?","How did you show a helper where to hold on?","What signal meant it was time to let go?","How did the setup change for a piece twice the size?","What might someone watching the tool have missed?"],"follow":["What touched the table?","Where was the weight resting?","Which edge liked to lift up?","What helped you get a better grip?","Where did you tuck the loose end?","What moved when you relaxed your hold?"],"revisit":["What did you use before you found a good way to hold it?","How would a helper know they were pulling too hard?"]},{"title":"A Sound That Told Me","period":"When I knew to listen","first":"What sound told you it was time to do something different?","q":["What made that sound?","Where in the room could you hear it best?","What else was going on in the background?","How would you spell the sound on paper?","What did you hear just before it changed?","How long did the new sound last?","Which part of the sound caught your attention?","What did you feel through the handle or the work itself?","Where did you look to see what was happening?","What did you do as soon as you heard it?","How did that change what you heard next?","What did a quiet spell tell you?","What did you rely on when the room got noisy?","How did you learn which noises you could ignore?","What did you call that sound around the shop or house?","What would you ask someone beside you to listen for?"],"follow":["What else makes a sound like that?","How far away could you hear it?","What was moving at the time?","How did the sound change with the speed of the work?","Who would have known that sound right away?","What was the last noise of the day?"],"revisit":["What sound did visitors always ask about?","Where else have you heard a sound like that?"]},{"title":"What Went Wrong","period":"The day I had to rethink it","first":"What’s a small surprise that made you stop and take a closer look?","q":["What were you making that day?","Where were you in the job when you noticed something odd?","What had you expected to see?","What made you look twice?","How did you check your hunch?","What happened when you tried the piece out?","Where did the trouble seem to start?","What did you notice when you went back a step?","Which part was working just as you’d hoped?","What could you use again?","How did you decide what to leave alone for a while?","What did you try before you settled on a plan?","What did a fresh look bring to light?","How did the rest of that day go?","What happened to the piece in the end?","Which part of the story do you like telling now?"],"follow":["What was on the table that day?","How much was already finished?","Where could you see the difference?","What did you set aside first?","What made you want to try again?","What name would you give that particular mix-up?"],"revisit":["What part would you still do exactly the same way?","How did that piece come up in conversation later?"]},{"title":"My Little Fix","period":"On the next try","first":"What did you start doing differently after that first try?","q":["Which part of the job did you want to make easier?","Where did the idea for a change come from?","What did you already have on hand?","How did you put those bits and pieces to use?","What did you try it out on first?","Which step did you move up or save for later?","What did you change about the way you held the work?","How did you remind yourself to do it the new way?","What was the first sign your idea might work?","How did the two results look side by side?","What did you adjust on the second go?","Which detail turned out to matter most?","When did the old way still come in handy?","How much time did the change take or save?","How would you explain your trick to a friend?","What little change has someone else made to your idea?"],"follow":["What was the simplest part of the fix?","Where did you keep the things you needed?","What did you mark or label?","How long did it take to set up?","Which step could you skip afterward?","What did you call your invention?"],"revisit":["What did you do when you had to improvise away from home?","Who found a different use for the same trick?"]},{"title":"The Last Check","period":"Just before I called it done","first":"What was the last thing you checked before calling it done?","q":["Where did you put the piece to get a good look?","Which way did you turn it first?","What showed up in a different light?","Where did you run a fingertip over the work?","What did you want to feel there?","How did you check a part that was hard to see?","What did you compare it with?","What would the person using it notice first?","How did you try it out the way they would?","What tended to need one last touch?","Which tool did you keep out until the very end?","What was worth going back to change?","How did you decide when to leave well enough alone?","Whose opinion did you enjoy hearing at that point?","What did you say when you were satisfied?","What happened to the piece once you let it go?"],"follow":["Which edge did you check first?","How did the underside look?","What did you check from a distance?","Which part had to fit just right?","What sound went with that last check?","How did you show that it was ready?"],"revisit":["What did you learn from seeing that piece in use?","How did you check a whole set against the first one?"]},{"title":"Putting Things Away","period":"At the end of the day","first":"How did you leave things so you could start again tomorrow?","q":["What did you put away first?","Which tool took a little extra care?","What did you use to wipe things down?","How could you tell when something needed to dry longer?","What did you hang up instead of laying it flat?","Where did the smallest pieces go?","How did you keep things that belonged together in one place?","What scraps were worth saving?","What ended up in the sweepings?","How did you make a place for unfinished work?","What did you leave out in plain sight?","How did you mark the spot where you wanted to pick up?","Who shared the last few chores with you?","What did you notice once the surface was clear?","What was the final sound before you left?","Which part of that routine made the next day easier?"],"follow":["What was in your pockets?","Where did the rag go?","What had a hook of its own?","Which things nested inside each other?","What was still on your hands?","How did the place smell by then?"],"revisit":["What did you find the next morning that you’d overlooked?","How did you pack everything for a longer break?"]},{"title":"The Move I Still Make","period":"In my hands today","first":"What do your hands still do before you even think about it?","q":["Where did you catch yourself doing it most recently?","What were you holding at the time?","What set the motion off?","Which part of the old job comes back with it?","Where does the movement begin?","What path does your hand follow?","How much space does that motion take?","What tells you the move is complete?","How has the motion changed over the years?","What feels just the way it always did?","Where else has that old habit come in handy?","Who would recognize the move from across a room?","Whose hands come to mind when you picture it?","What would you like someone to notice about the gesture?","How would you put the motion into words for a reader?","What line about your work would you like us to keep?"],"follow":["What ordinary object brings it back?","How would you draw its shape in the air?","Which part goes by almost too fast to see?","What word goes with the motion?","Where might you use it again this week?","What would you like to add before we close?"],"revisit":["What other gesture have you noticed since we last talked?","Who would you like to share that last line with?"]}]</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), page=$("view");
+const doors=JSON.parse($("doors").textContent), key="wren.reason.talk.vol03.recorder.v1";
+const num=i=>String(i+1).padStart(2,"0");
+const clean=s=>String(s??"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+const icon=t=>`<svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${t==="lock"?'<rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/>':t==="ok"?'<path d="m4 12 5 5L20 6"/>':'<path d="M3 12h17m-7-7 7 7-7 7"/>'}</svg>`;
+const labels={name:"Name",place:"Place",year:"Year",tool:"Tool",move:"Move",trick:"Trick",first:"First answer",notes:"Listening notes",line:"One line to keep",paragraph:"Keepsake paragraph"};
+const groups=[["q",0,8,"Questions 1–8"],["q",8,16,"Questions 9–16"],["follow",0,6,"If the Story Stops"],["revisit",0,2,"Second Visits"]];
+function blank(){return {open:false,done:[],entries:doors.map(()=>({}))}}
+let book=blank(),requested=null,damaged=false,storageOK=true,selected=null;
+function alertSave(){
+ storageOK=false;
+ $("warning").textContent="This browser couldn’t save your notes. Download TXT before leaving this page.";
+}
+try{
+ const saved=localStorage.getItem(key);
+ if(saved){
+  damaged=true;
+  const parsed=JSON.parse(saved);
+  if(Array.isArray(parsed.done)&&Array.isArray(parsed.entries)&&parsed.entries.length===doors.length&&parsed.entries.every(n=>n&&typeof n==="object"&&Object.values(n).every(v=>typeof v==="string"))){
+   book={open:parsed.open===true,done:[...new Set(parsed.done.filter(i=>Number.isInteger(i)&&i>=0&&i<doors.length))],entries:parsed.entries};
+   damaged=false;
+  }
+ }
+}catch{alertSave()}
+if(damaged){
+ storageOK=false;
+ $("warning").textContent="These saved notes can’t be read. New entries will last only until you leave this page. Download TXT to keep them. Reset clears the old entries.";
+}
+function save(){
+ if(damaged)return;
+ try{localStorage.setItem(key,JSON.stringify(book));storageOK=true;$("warning").textContent=""}
+ catch{alertSave()}
+}
+function say(s){$("status").textContent=s}
+function navigate(area,content,move=true){
+ say("");
+ for(const id of ["home","timeline"])if(area===id)$(id).setAttribute("aria-current","page");else $(id).removeAttribute("aria-current");
+ page.innerHTML=content;
+ if(move){page.querySelector("h1").focus();window.scrollTo(0,0)}
+}
+function written(i){return Object.values(book.entries[i]).some(s=>s.trim())}
+function meter(){
+ return `<div class="meter"><b>${book.done.length} of 12 complete</b><div class="marks" aria-hidden="true">${doors.map((_,i)=>`<i class="${book.done.includes(i)?"done":""}"></i>`).join("")}</div></div>`
+}
+function list(move=true){
+ selected=null;
+ navigate("home",$("banner").innerHTML+`
+ <div class="bar">${meter()}<div class="actions">${book.open?`<strong>All 12 doorways open</strong>`:`<button data-action="unlock">${icon("lock")} Unlock all</button>`}</div></div>
+ <section class="cards" aria-label="Twelve doorways">
+ ${doors.map((d,i)=>{
+  const lock=i>0&&!book.open, done=book.done.includes(i), used=written(i);
+  const status=lock?icon("lock")+" Locked":done?icon("ok")+" Complete":used?"In progress":"Open";
+  const cta=lock?"Enter book code":used||done?"Resume visit":i===0?"Try doorway 01":"Open doorway";
+  return `<article class="card ${lock?"":"started"}">
+    <div class="row"><span>Doorway ${num(i)}</span><span class="state">${status}</span></div>
+    <h2>${clean(d.title)}</h2>
+    <p class="muted">${clean(d.period)}</p>
+    <blockquote>${clean(d.first)}</blockquote>
+    <button class="${lock?"":"main"}" data-door="${i}" aria-label="${cta} · ${clean(d.title)}">${cta} ${icon(lock?"lock":"arrow")}</button>
+   </article>`
+ }).join("")}
+ </section>`,move);
+}
+function askCode(i){
+ requested=i;
+ $("pin").value="";
+ $("pin").removeAttribute("aria-invalid");
+ $("badpin").textContent="";
+ $("unlock").showModal();
+ $("pin").focus();
+}
+function checkCode(){
+ if($("pin").value.trim()!=="6103"){
+  $("badpin").textContent="That code doesn’t match. Try the four digits on page 182.";
+  $("pin").setAttribute("aria-invalid","true");$("pin").select();return;
+ }
+ book.open=true;save();$("unlock").close();
+ if(requested===null)list();else door(requested);
+ say("All 12 doorways are open.");
+}
+function field(i,k,h=0,hint=""){
+ const val=book.entries[i][k]||"";
+ const label=labels[k]||"Answer";
+ return `<div class="field"><label for="v-${k}">${label}${hint?` <span class="hint">${hint}</span>`:""}</label>${h?`<textarea rows="${h}" id="v-${k}" data-key="${k}" autocomplete="off" spellcheck="false"></textarea>`:`<input id="v-${k}" data-key="${k}" type="text" autocomplete="off" spellcheck="false" value="${clean(val)}">`}</div>`
+}
+function promptSet(d,i,[k,start,stop,title]){
+ const replies=d[k].slice(start,stop).filter((_,j)=>book.entries[i][k+(start+j)]?.trim()).length;
+ return `<details class="summary" ${k==="q"&&start===0?"open":""} data-group="${k}${start}"><summary><span>${title}<span class="count">${replies?` · ${replies} ${storageOK?"saved":"entered"}`:""}</span></span></summary>
+ <ol start="${start+1}">${d[k].slice(start,stop).map((q,j)=>{
+  const n=start+j,f=k+n, answered=book.entries[i][f]?.trim();
+  return `<li><div class="ask"><span aria-hidden="true">${num(n)}</span><p id="q-${f}">${clean(q)}</p></div>
+   <details class="answer"><summary>${answered?"Read or edit answer":"Add an answer"}</summary>
+     ${field(i,f,3)}
+   </details></li>`
+ }).join("")}</ol></details>`;
+}
+function saveText(){return storageOK?"Saved in this browser.":"Download TXT to keep your notes."}
+function completion(i){
+ const done=book.done.includes(i);
+ $("complete").textContent=done?"Mark incomplete":"Mark complete";
+ $("finished").textContent=`Doorway ${num(i)} ${done?"complete":"open"} · ${book.done.length} of 12 complete`;
+}
+function door(i){
+ if(i>0&&!book.open){askCode(i);return}
+ selected=i;
+ const d=doors[i];
+ navigate("home",`<section class="chapter overline">
+  <div class="row"><p class="eyebrow">Doorway ${num(i)} · p. ${15+8*i}</p><button class="plain" data-action="back">All doorways</button></div>
+  <h1 tabindex="-1">${clean(d.title)}</h1><p class="muted">${clean(d.period)}</p>
+  <div class="actions"><button data-action="notes">Go to notes ${icon("arrow")}</button><button data-action="finish">Finish this visit</button></div>
+  <div class="spread">
+   <article class="sheet">
+    <h2 id="questions" tabindex="-1">The First Question</h2>
+    <p>Ask permission before taking notes. Every question is optional.</p>
+    <div class="opening"><blockquote class="lead">${clean(d.first)}</blockquote><p><em>If you'd rather skip this one, that's fine.</em></p></div>
+    ${field(i,"first",3)}
+    ${groups.map(g=>promptSet(d,i,g)).join("")}
+    <div class="actions"><button data-action="notes">Go to notes ${icon("arrow")}</button></div>
+   </article>
+   <article class="panel">
+    <div class="notes-header"><h2 id="notes" tabindex="-1">Interview notes</h2>
+    <p>Type only what you both want to keep. This page saves text in this browser. It doesn’t record sound.</p></div>
+    ${field(i,"name",0,"A first name or initials will do.")}
+    <div class="pair">${field(i,"place")}${field(i,"year")}</div>
+    <p class="hint">Use a year or a phrase like “early 1970s.” Leave it blank if you’re unsure.</p>
+    ${field(i,"tool",0,"Name what they held.")}
+    ${field(i,"move",2,"Describe the motion.")}
+    ${field(i,"trick",2,"Jot down what made the job easier.")}
+    ${field(i,"notes",4)}
+    ${field(i,"line",2,"Read it back in the speaker’s own words.")}
+    ${field(i,"paragraph",5)}
+    <p class="save" id="save" role="status" aria-live="polite">${storageOK?"Changes save in this browser.":saveText()}</p>
+    <div class="actions"><button data-action="questions">Back to questions</button></div>
+    <div class="overline"><h2 id="finish" tabindex="-1">Before you finish</h2>
+    <p>Read the notes together. Change or remove anything the speaker wants left out.</p>
+    <p id="finished" role="status" aria-live="polite"></p>
+    <div class="actions">
+     <button class="main" id="complete" data-action="done"></button>
+     ${i+1<doors.length?`<button data-door="${i+1}">${book.open?"Next doorway":"Unlock more doorways"} ${icon(book.open?"arrow":"lock")}</button>`:""}
+     <button data-action="time">Handwork Timeline</button>
+     <button data-action="download">Download TXT</button>
+     <button class="plain" data-action="back">All doorways</button>
+    </div></div>
+   </article>
+  </div>
+ </section>`);
+ page.querySelectorAll("textarea").forEach(t=>{t.value=book.entries[i][t.dataset.key]||"";if($("q-"+t.dataset.key))t.setAttribute("aria-describedby","q-"+t.dataset.key)});
+ completion(i);
+}
+page.addEventListener("input",e=>{
+ const el=e.target,k=el.dataset.key;
+ if(!k||selected===null)return;
+ book.entries[selected][k]=el.value;
+ save();
+ const t=saveText();
+ if($("save").textContent!==t)$("save").textContent=t;
+ const a=el.closest(".answer");
+ if(a){
+  a.querySelector("summary").textContent=el.value.trim()?"Read or edit answer":"Add an answer";
+  const row=a.closest(".summary");
+  const n=Array.from(row.querySelectorAll("textarea")).filter(t=>t.value.trim()).length;
+  row.querySelector(".count").textContent=n?` · ${n} ${storageOK?"saved":"entered"}`:"";
+ }
+});
+function dateValue(v){
+ const m=(v||"").match(/(?:^|[^0-9])([0-9]{4})(?![0-9])/);
+ return m?Number(m[1]):Infinity;
+}
+function ordered(){
+ return doors.map((d,i)=>({d,i,e:book.entries[i]})).filter(({i})=>written(i)&&(book.open||i===0)).sort((a,b)=>dateValue(a.e.year)-dateValue(b.e.year)||a.i-b.i);
+}
+function timeline(){
+ selected=null;
+ const rows=ordered();
+ navigate("timeline",`<section class="timeline overline">
+ <p class="eyebrow">TALK · Volume 03</p>
+ <h1 tabindex="-1">Handwork Timeline</h1>
+ <p>Entries follow the first four-digit year you wrote. Ties follow doorway order. Undated entries come last.</p>
+ ${rows.length?`<div class="line">${rows.map(({d,i,e})=>`<article class="event" data-event="${i}">
+   <div class="row"><span class="year">${clean(e.year?.trim()||"Year unknown")}</span><span>Doorway ${num(i)}</span></div>
+   <h2>${clean(d.title)}</h2><dl>${["name","place","tool","move","trick"].filter(k=>e[k]?.trim()).map(k=>`<dt>${labels[k]}</dt><dd>${clean(e[k].trim())}</dd>`).join("")}</dl>
+   ${e.line?.trim()?`<blockquote>“${clean(e.line.trim())}”</blockquote>`:""}
+   <button data-door="${i}">Open doorway ${num(i)} ${icon("arrow")}</button>
+ </article>`).join("")}</div>`:
+ `<div class="sheet summary"><h2>Your first entry</h2><p>Write a tool, a move or a few words in any open doorway. Your entry will appear here.</p>
+ <div class="actions"><button class="main" data-door="0">Try doorway 01 ${icon("arrow")}</button></div></div>`}
+ <div class="actions"><button data-action="back">All doorways</button>
+ ${rows.length?'<button data-action="download" class="main">Download TXT</button>':""}</div>
+ </section>`);
+}
+function exportFile(){
+ const rows=ordered();
+ if(!rows.length){say("There are no notes to download yet. Write a few words in a doorway first.");$("status").scrollIntoView({block:"nearest"});return}
+ const lines=["The Work My Hands Remember","TALK · Volume 03","Handwork Timeline",""];
+ for(const {d,i,e} of rows){
+  lines.push(`${e.year?.trim()||"Year unknown"} · Doorway ${num(i)} · ${d.title}`);
+  for(const k of ["name","place","tool","move","trick","line"])if(e[k]?.trim())lines.push(`${labels[k]} — ${e[k].trim()}`);
+  lines.push("");
+ }
+ lines.push("Interview notes","");
+ for(const {d,i,e} of [...rows].sort((a,b)=>a.i-b.i)){
+  lines.push(`Doorway ${num(i)} · ${d.title}`);
+  for(const k of ["name","place","year","tool","move","trick"])if(e[k]?.trim())lines.push(`${labels[k]} — ${e[k].trim()}`);
+  if(e.first?.trim())lines.push("",d.first,e.first.trim());
+  for(const [k,start,stop,title] of groups){
+   let heading=false;
+   for(let n=start;n<stop;n++)if(e[k+n]?.trim()){
+    if(!heading){lines.push("",title);heading=true}
+    lines.push(`${n+1}. ${d[k][n]}`,e[k+n].trim(),"");
+   }
+  }
+  for(const k of ["notes","line","paragraph"])if(e[k]?.trim())lines.push("",labels[k],e[k].trim());
+  lines.push("");
+ }
+ const link=document.createElement("a");
+ const url=URL.createObjectURL(new Blob([lines.join("\n")],{type:"text/plain;charset=utf-8"}));
+ link.href=url;link.download="TALK03-Handwork-Timeline.txt";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
+ say("TXT download requested. Keep your copy somewhere private.");
+}
+function back(){
+ const i=selected;list();
+ if(i!==null){const btn=page.querySelector(`[data-door="${i}"]`);btn.focus();btn.closest("article").scrollIntoView({block:"nearest"})}
+}
+page.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;
+ if(b.dataset.door!==undefined){door(Number(b.dataset.door));return}
+ const a=b.dataset.action;
+ if(a==="unlock")askCode(null);
+ if(a==="back")back();
+ if(a==="time")timeline();
+ if(a==="download")exportFile();
+ if(["questions","notes","finish"].includes(a)){$(a).focus();$(a).scrollIntoView({block:"start"})}
+ if(a==="done"){
+  const i=selected;
+  book.done=book.done.includes(i)?book.done.filter(n=>n!==i):[...book.done,i];
+  save();completion(i);$("save").textContent=saveText();
+ }
+});
+$("home").onclick=()=>list();
+$("timeline").onclick=timeline;
+$("export").onclick=exportFile;
+$("check").onclick=checkCode;
+$("pin").addEventListener("keydown",e=>{if(e.key==="Enter")checkCode()});
+$("reset").onclick=()=>$("clear").showModal();
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>b.closest("dialog").close());
+$("erase").onclick=()=>{
+ let ok=true;
+ try{localStorage.removeItem(key);damaged=false;storageOK=true;$("warning").textContent=""}
+ catch{ok=false;$("warning").textContent="Browser storage is unavailable. Older entries may still be in this browser."}
+ book=blank();$("clear").close();list();say(ok?"Notes and progress erased. Doorway 01 is open.":"This page was cleared. Browser storage couldn’t be cleared.");
+};
+list(false);
+</script>
+</body>
+</html>
