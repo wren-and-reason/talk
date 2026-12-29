@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; font-src 'none'; frame-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Two Versions of Our First Place · TALK · Volume 02</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--paper:#F8F1E5;--clay:#9C4A33;--deep:#6E3324;--gold:#A5762F;--ink:#2C2622;--sub:#614D42;--fine:#DCC9B3;--page:#FFFCF6;--tint:#F4E4D6;--leaf:#305543;--serif:Georgia,'Times New Roman',serif;font:18px/1.52 Arial,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;border-top:6px solid var(--clay);overflow-wrap:anywhere}
+[hidden]{display:none!important}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.13;color:var(--deep);text-wrap:balance}
+h1{font-size:clamp(2.2rem,5.2vw,3.65rem);letter-spacing:-.035em}
+h2{font-size:clamp(1.7rem,3.3vw,2.1rem);letter-spacing:-.02em}
+h3{font-size:1.48rem}
+h4{font-size:1.23rem}
+p{max-width:68ch}
+strong{color:var(--deep)}
+button,input,textarea,summary{font:inherit;color:inherit}
+button,summary,textarea,input{border:2px solid var(--clay);border-radius:9px;padding:.5rem .88rem;min-height:54px;min-width:54px}
+button,summary{font-weight:bold;background:var(--page);color:var(--deep);cursor:pointer;line-height:1.3}
+button{display:inline-flex;align-items:center;justify-content:center;gap:.5rem}
+button:hover,summary:hover{background:var(--tint)}
+button.fill,button[aria-current=page]{background:var(--clay);color:white;border-color:var(--clay)}
+button.fill:hover,button[aria-current=page]:hover{background:var(--deep);border-color:var(--deep)}
+button:disabled{cursor:default;border-color:#BDAB96;background:#EFE5D6;color:var(--sub)}
+input,textarea{display:block;width:100%;background:white;margin-top:.35rem;border-color:#896857;font-weight:normal;color:var(--ink);padding:.64rem .74rem}
+textarea{resize:vertical;min-height:120px}
+:where(button,input,textarea,summary):focus-visible{outline:4px solid #165572;outline-offset:4px}
+[tabindex="-1"]:focus{outline:none}
+:where(button,summary,input,textarea,h1,h2){scroll-margin-block:1.2rem}
+#shell{width:min(1180px,92%);margin-inline:auto}
+header,.row,.spread,.sign,.bar,.topline{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+header,.spread,.bar{justify-content:space-between}
+header{padding:1rem 0 .85rem}
+.sign{font:bold 1.45rem/1.2 var(--serif);letter-spacing:-.02em}
+.sign img{object-fit:contain;mix-blend-mode:multiply}
+.series,.over,.num{color:var(--clay);font-weight:bold;letter-spacing:.055em}
+.series{border-left:1px solid var(--gold);padding-left:.8rem}
+.over{text-transform:uppercase;letter-spacing:.086em;line-height:1.4}
+#progress{color:var(--deep);font-weight:bold;display:grid;gap:.36rem}
+#track{height:.5rem;display:grid;gap:4px;grid-template-columns:repeat(12,1fr)}
+#track span{background:#D6BFA1;border-radius:3px}
+#track .done{background:var(--leaf)}
+nav{display:flex;align-items:stretch;border-block:1px solid #C6AC8F;padding-block:.58rem;gap:.4rem}
+nav button{border-color:transparent;background:transparent;padding-inline:.82rem}
+nav button:last-child{margin-left:auto;border:2px solid var(--clay)}
+.ico{width:24px;height:24px;flex:none}
+main{margin-top:1.5rem}
+.alert:not(:empty){margin-top:.95rem;border-left:5px solid var(--clay);background:var(--page);padding:.65rem 1rem;color:var(--deep);font-weight:bold}
+#error,#fault{color:#7D251D}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:1.4rem;padding:.2rem .45rem}
+.hero h1{max-width:16ch}
+.hero p:not(.over),.lead{font-size:1.12rem;color:var(--sub);max-width:55ch}
+.hero-art{width:100%;display:block;max-height:335px}
+.stack{display:grid;gap:1rem}
+.stack.tight{gap:.58rem}
+.stack>*{align-self:start}
+.access{background:var(--tint);padding:1rem 1.3rem;border-left:5px solid var(--clay);border-radius:0 12px 12px 0;margin-top:1.4rem}
+.access .row{gap:.6rem}
+#error:empty{display:none}
+#error:not(:empty){margin-top:0;flex-basis:100%}
+#stage>.spread+.stack{margin-top:1rem}
+.access input{max-width:8rem;margin:0;letter-spacing:.15em}
+.access label{font-weight:bold;color:var(--deep)}
+#doors,.section{margin-top:1.85rem}
+.deck{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.08rem}
+.card,.panel,.entry,dialog{padding:1.3rem;background:var(--page);border:1px solid var(--fine);border-radius:15px;box-shadow:0 3px 0 #6e33240d}
+.card{display:flex;flex-direction:column;gap:.76rem;align-items:stretch}
+.card h3{color:var(--ink)}
+.card .title{flex:1}
+.card .tileq{font:1.22rem/1.38 var(--serif);flex:2}
+.card .topline{border-bottom:1px solid var(--fine);padding-bottom:.62rem;justify-content:space-between}
+.openable{border-top:4px solid var(--clay)}
+.state,.sub{color:var(--sub)}
+.complete{color:var(--leaf);font-weight:bold}
+.state{display:flex;align-items:center;gap:.28rem}
+.state svg{width:21px;height:21px}
+.breadcrumb{font-weight:bold;color:var(--clay)}
+.split,.pair,.dates{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+.split{align-items:start}
+.panel,.entry{padding:clamp(1rem,2.4vw,1.6rem)}
+.prompt{background:var(--deep);padding:1.25rem;border-radius:12px;color:#FFFDF9}
+.prompt .over{color:#FFE6C7}
+.prompt p:nth-child(2){font:1.47rem/1.33 var(--serif)}
+.prompt .row{gap:.5rem}
+.prompt .row button{flex:1;padding-inline:.3rem;border-color:transparent}
+summary{padding:.66rem .76rem}
+.ask{display:block;text-align:left;border:none;background:transparent;padding:.55rem .45rem;width:100%;font-weight:normal;color:var(--ink)}
+.ask[aria-pressed=true]{background:var(--tint);font-weight:bold;color:var(--deep)}
+ol{padding:.5rem 0 0 1.9rem}
+li{padding-left:.05rem}
+li+li{border-top:1px solid var(--fine)}
+li::marker{color:var(--clay);font-weight:bold}
+label{font-weight:bold;color:var(--deep)}
+.copy{white-space:pre-wrap}
+.versions{border-block:1px solid var(--fine);padding-block:1rem}
+.versions>div+div{border-left:1px solid var(--fine);padding-left:1.1rem}
+.keep{border-left:4px solid var(--gold);padding:.5rem .9rem;background:var(--paper)}
+.year{font:bold 1.48rem/1.2 var(--serif);color:var(--deep)}
+.timeline{grid-template-columns:minmax(0,1fr) minmax(0,2.3fr) auto;align-items:center;gap:1rem;display:grid}
+footer{margin:2.6rem 0 0;border-top:1px solid var(--gold);padding:1.2rem .2rem 2.1rem;color:var(--sub)}
+footer p{max-width:77ch}
+footer .by{margin-top:1.25rem;font:1.06rem/1.35 var(--serif)}
+dialog{max-width:min(29rem,92vw);color:var(--ink)}
+dialog::backdrop{background:#2C2622A8}
+@media(max-width:1000px){
+.deck{grid-template-columns:repeat(2,minmax(0,1fr))}
+nav button{padding-inline:.5rem}nav button .ico{display:none}
+.access{gap:.7rem}
+}
+@media(max-width:820px){
+nav{display:grid;grid-template-columns:1fr 1fr;gap:.38rem}
+nav button:last-child{margin:0}
+nav button{border-color:var(--fine);padding:.45rem .25rem}
+.split,.timeline{grid-template-columns:1fr}
+.timeline{gap:.6rem}
+.hero{grid-template-columns:1.45fr 1fr;gap:.5rem}
+.hero h1{font-size:2.25rem}
+.hero p:not(.over){font-size:1rem}
+.sign{font-size:1.27rem;gap:.48rem}
+.sign img{width:42px;height:42px}
+.series{border:0;padding:0}
+#progress{min-width:36%}
+}
+@media(max-width:640px){
+#shell{width:calc(100% - 32px)}
+header{padding:.74rem 0 .65rem;gap:.56rem}
+#progress{display:flex;align-items:center;gap:.7rem;width:100%}
+#track{flex:1}
+.hero{display:block;padding:0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 26%;gap:.76rem 0}
+.hero .stack{display:contents}
+.hero h1{grid-column:1;grid-row:2}
+.hero-art{grid-column:2;grid-row:2;align-self:center}
+.hero p,.hero .row{grid-column:1/-1}
+header>.row{display:grid;grid-template-columns:auto;gap:0;position:relative;padding-left:58px}
+.sign img{position:absolute;left:0;top:1px;width:49px;height:49px}
+.hero .stack{gap:.75rem}
+#stage>.spread+.stack{margin-top:1rem}
+.hero h1{font-size:clamp(2.12rem,10.1vw,2.65rem)}
+.deck,.dates{grid-template-columns:1fr}
+.hero .row button,.bar button,.access button,.timeline button{flex:1}
+.access{padding:.88rem .9rem}
+.access .row{width:100%}
+.access input{max-width:48%}
+main{margin-top:1.12rem}
+.panel,.entry,.card{padding:.92rem}
+.pair{gap:.68rem}
+.versions>div+div{padding-left:.65rem}
+.spread{gap:.65rem}
+.prompt{padding:1rem}
+.prompt p:nth-child(2){font-size:1.34rem}
+.bar{align-items:stretch}
+}
+@media(max-width:384px){
+.hero-art{display:none}.hero h1{max-width:100%;grid-column:1/-1}
+.pair:not(.versions),nav{grid-template-columns:1fr}
+.sign{font-size:1.17rem}
+}
+@media(prefers-contrast:more){
+:root{--sub:#2C2622;--fine:#6E3324;--clay:#6E3324}
+}
+</style>
+</head>
+<body>
+<div id="shell">
+<header>
+<div class="row"><div class="sign"><img width="52" height="52" alt="" src="data:image/webp;base64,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">Wren &amp; Reason</div><div class="series">TALK · Volume 02</div></div>
+<div id="progress"><span id="count"></span><div id="track" aria-hidden="true"></div></div>
+</header>
+<nav aria-label="Interview recorder">
+<button id="home"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 21V4h16v17M8 21V7h8v14M2 21h20M12 13h2"/></svg>Doorways</button>
+<button id="compare"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v16M3 4l9 2 9-2v15l-9 2-9-2z"/></svg>Two-Version Compare</button>
+<button id="timeline"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 4v16M12 5h9m-9 7h6m-6 7h9"/><g fill="currentColor"><circle cx="7" cy="5" r="1.8"/><circle cx="7" cy="12" r="1.8"/><circle cx="7" cy="19" r="1.8"/></g></svg>Timeline</button>
+<button id="export"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v13M6 10l6 6 6-6M4 15v6h16v-6"/></svg>Export TXT</button>
+</nav>
+<div class="alert" id="fault" role="alert"></div>
+<div class="alert" id="notice" role="status" aria-live="polite"></div>
+<main id="stage"></main>
+<noscript>This interview notebook needs JavaScript. You can also write your notes in the book.</noscript>
+<footer>
+<div class="spread">
+<p><strong>Notes save in this browser when available.</strong> Anyone using it can read them. Clearing site data may erase them. Use Export TXT to keep a copy in a private place.</p>
+<button id="reset">Reset notebook</button>
+</div>
+<p class="by">Two Versions of Our First Place &nbsp;·&nbsp; Eunju Song &nbsp;·&nbsp; Wren &amp; Reason</p>
+</footer>
+</div>
+<dialog id="confirm" aria-labelledby="resetTitle" aria-describedby="explain">
+<div class="stack">
+<h2 id="resetTitle">Erase this notebook?</h2>
+<p id="explain">This removes all notes and progress for TALK Volume 02 in this browser and locks doorways 02–12 again. You can’t undo this. Any text files you saved will stay on your device.</p>
+<div class="row"><button autofocus id="cancel">Keep my notes</button><button id="erase" class="fill">Erase everything</button></div>
+</div>
+</dialog>
+<template id="art">
+<svg class="hero-art" viewBox="0 0 440 324" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#F0DDC4" d="M30 273C10 158 73 25 213 24S430 158 413 273Z"/>
+<path d="M72 226V112L208 27l147 85v114" fill="#FFFCF6"/>
+<g stroke="#6E3324" stroke-width="3.2">
+<path d="M48 120 207 19l163 100M72 119v142m272-142v143M77 116l130-82 132 81"/>
+<path d="M266 53V25h27v46M261 25h37"/>
+<path d="M87 136h48v71H87zM282 136h48v71h-48z" fill="#E9D1AA"/>
+<path d="M111 136v71m-24-36h48m171-35v71m-24-36h48M83 208h55m141 0h55"/>
+<path d="M151 263V140a57 57 0 0 1 114 0v123Z" fill="#E8BE91"/>
+<path d="M162 263V141a46 46 0 0 1 92 0v122Z" fill="#9C4A33"/>
+<path d="M173 142a35 35 0 0 1 70 0Z" fill="#F8F1E5"/>
+<path d="M208 142v-35m0 35-26-23m26 23 26-23M175 155h27v38h-27zM214 155h27v38h-27zM175 213h27v39h-27zM214 213h27v39h-27z"/>
+<circle cx="240" cy="203" r="5" fill="#F0C878"/>
+<path d="M137 264h143v14H137zM121 279h175v14H121zM26 294h387" fill="#F4E4D6"/>
+<path d="M93 293v-34m6 0v-10m-6 9-25-32m25 30 26-25" stroke-width="2"/>
+<path d="M94 255q-9-29 5-37 13 19-5 37ZM84 248q-23 0-24-22 22 3 24 22ZM101 251q-2-19 24-23-2 20-24 23Z" fill="#78876A"/>
+<path d="M70 256h46v8H70zm5 9 5 28h26l5-28" fill="#C17B56"/>
+<path d="M336 292V238m0 25q17-35 33-33m-33 43q-13-23-31-23" stroke-width="2.4"/>
+<path d="M334 252q-13-12-1-32 18 13 1 32ZM347 253q2-25 28-25-3 24-28 25ZM326 269q-24-1-26-22 23-1 26 22ZM344 274q3-14 23-13-4 16-23 13Z" fill="#78876A"/>
+<path d="M45 304h62m192 0h79M152 308h112" stroke="#A5762F" stroke-width="2.5"/>
+</g>
+</svg>
+</template>
+<script id="doorData" type="application/json">[{"title":"The Door We Opened Together","period":"Moving day","first":"What came through that door with you the first time?","q":["Where were you standing when the door opened?","What could you see at eye level?","How did the door feel as it swung open?","What sound came from inside?","Where did the light fall in the entry?","What did the air smell like just past the door?","Who else comes to mind on moving day?","What did you want to show the other person?","What could you reach without taking a step?","Where did you set your things down?","What caught you by surprise about the room?","How did you find your way around that first day?","What was the view when you turned back?","How would you have told a friend which door was yours?","What would you put on the floor in your sketch?","When did walking in start to feel ordinary?"],"follow":["What color would you try for the door?","Where would you put a little X for yourself?","What did you see near your feet?","What might someone outside have heard?","Which part would you draw a little bigger?","What word fits the way you felt going in?"],"revisit":["What would you add to the view from outside today?","How would you draw the same entrance on your hundredth trip home?"]},{"title":"The Stairs That Creaked","period":"The first few trips","first":"How would you get from the street to your room with both hands full?","q":["Where did that first trip start?","What was under your feet along the way?","How did the sound change as you went?","What part of the trip took the most thought?","Where could you stop for a minute?","What did you use for balance?","What could you smell on the way in?","Whose footsteps could you pick out from a distance?","What was it like to take that route after dark?","How did you make room for someone going the other way?","What went by at shoulder height?","Where would a dropped coin have rolled?","What did you learn to carry in one trip?","How did you know someone was almost home?","Which stretch could you cover with your eyes shut?","What sound would give this place away to you now?"],"follow":["What shape does the route make?","Where does your pencil slow down?","What could you hear through the walls?","How would you tap out the rhythm of the trip?","What would a visitor notice about the floor?","Which part feels shortest in your drawing?"],"revisit":["Which sounds came from the building itself?","What would this trip look like to someone watching from below?"]},{"title":"The Hall Closet","period":"Unpacking week","first":"What needed a home of its own as soon as you unpacked?","q":["What was still in a box a week later?","How much space did you have to work with?","What did you keep within easy reach?","Where did wet things go?","What was the scent of that space?","How did you decide whose things went where?","What did you bring from the place before?","Which item was an odd fit?","What made a noise when you went looking for a coat?","How did you use the space down low?","What came out only when company was due?","Where would you look for something small and missing?","What did you end up borrowing from each other?","How did the space change with the seasons?","What could a guest have guessed about you from one look?","Which piece would you like to take down and hold again?"],"follow":["What texture comes to mind first?","How high could you reach?","What color stands out in that little space?","Where would you hang a bag?","What might turn up in a pocket?","Which object could you outline with one hand?"],"revisit":["Which item got a different job once you settled in?","What new space would you give a favorite thing if you could?"]},{"title":"The Kitchen Window","period":"Early mornings","first":"What could you watch while you waited for breakfast?","q":["Where did you like to stand in the kitchen?","What filled the bottom of the view?","How far could you see from there?","What was already moving when you got up?","Where did the morning light land?","Which sounds outside reached you first?","What smell told you someone else was up?","Who passed by often enough to seem familiar?","What did you do with your hands as you looked out?","How did the view change on a rainy morning?","What sat between you and the glass?","How did you let in a little air?","What could you see reflected in the window?","Which part of the scene changed most by noon?","What would you point out to someone new?","What made you linger there a minute longer?"],"follow":["What would you draw in the far corner?","Where was the brightest patch?","What color was the sky on the morning you picture?","How would you mark a breeze on the page?","What could you see if you leaned a little to one side?","Which sound belongs with your sketch?"],"revisit":["What did a change in the weather bring into view?","How would the kitchen look from the other side of the glass?"]},{"title":"The Table by the Wall","period":"The first meals","first":"Where did the two of you sit down to eat at first?","q":["How did you pick that spot for a meal?","What did you use for a table?","What was the first dish you remember sharing there?","Which smells stayed in the room afterward?","What did you have to move to make room for food?","Which way did the other person face?","What could you hear between bites?","What did you tend to pass back and forth?","How did a late supper differ from an early one?","What did you talk about over the dishes?","Who else found a seat there along the way?","How did you make an extra place?","What was that surface used for between meals?","Where did the crumbs end up?","What did you leave out for the next morning?","Which meal would you set out again for the two of you?"],"follow":["What was closest to your elbow?","How would you draw the edge of the eating space?","What held your drink?","Which way were you facing?","What was warm to the touch?","What little sound meant the meal was over?"],"revisit":["What would the two of you have served a surprise guest?","How would you set up for a meal there today?"]},{"title":"The Bathroom Mirror","period":"Weekday routines","first":"What part of getting ready took you to the mirror?","q":["What could you see behind you in the mirror?","Where did you set the things you used every day?","How did the light look on your face?","What happened when you turned on the tap?","Which scent would you recognize in a store today?","What could you use down to the very last drop?","Where did you hang things to dry?","How did you work out who went first?","What could you hear from the next room?","How did you tell your things apart?","What part of the room stayed cool?","Where could you prop up a second mirror?","What did you do differently on a day off?","Who taught you a little trick you used at that sink?","What would you pack first for a night away?","Which small habit from those mornings is still with you?"],"follow":["What shape was the glass?","How did the floor feel to bare feet?","What made a little rattle?","Where would a splash of water land?","What color would you pick for a towel?","Which part could you draw from the doorway?"],"revisit":["How would a drawing of the room at bedtime change?","What did the next person find when you left the room?"]},{"title":"The Mailbox","period":"The first letters","first":"How did you know the mail had come?","q":["Where did you go to check for mail?","What marked the spot as yours?","How did you reach in to get a letter?","What sounds came with a delivery?","Who might you run into on the way?","What time of day did you usually look?","How did the weather figure into that trip?","What sort of envelope caught your eye?","Whose handwriting could you spot right away?","Where did you take a letter to read it?","What kinds of things did you read aloud?","How did you leave mail for each other?","What did you do with the empty envelopes?","Where would a postcard from a friend end up?","What went into the first note you sent from that place?","Which part of the walk back can you still picture?"],"follow":["What did your fingers touch first?","How big was the opening?","What was at your back as you stood there?","How would you sketch the shape of a parcel?","What did the paper feel like?","Which corner would you open first?"],"revisit":["What made an ordinary piece of mail worth saving?","Whose point of view would you like to hear about that delivery?"]},{"title":"The Laundry Line","period":"Washdays","first":"Where could you find a damp shirt on washday?","q":["How could you tell it was laundry day?","What did you use to carry the load?","Where did you sort things out?","How did you get a heavy wet piece from here to there?","What did the air smell like as the clothes dried?","Which sound told you how things were going?","What got the best spot for drying?","What happened to socks on washday?","Who else used that space?","What did you do while you waited?","How did the season change the job?","What was the last thing to dry?","How did you decide a load was ready to come in?","Where did you put the clean pile?","What did the two of you fold differently?","Which piece would you know by touch alone?"],"follow":["What color would you hang up first?","Where did the water drip?","What part of the job took both hands?","How did you hold a corner in place?","What moved when the air stirred?","Where was there room to sit?"],"revisit":["How would you show someone your way of folding a sheet?","Which part of washday turned into a chance to visit?"]},{"title":"The Back Step","period":"Long afternoons","first":"Where did you go to catch a little air?","q":["What took you out that way most often?","How did the ground feel through your shoes?","Where could you rest a hand?","What was growing close by?","Which patch stayed in the shade?","What could you smell from somebody else's kitchen?","Whose voice carried from a nearby place?","How did you say hello from where you were?","What did you bring outside with you?","What would you set down on the step for a minute?","How did the scene change late in the afternoon?","What small visitor might you spot near your feet?","Where did water collect after a shower?","What could you see of the other homes around you?","How did you know it was time to go back in?","What did you like about that little stretch of time?"],"follow":["Which way did you look first?","What shape did the shade make?","Where was the nearest bit of green?","What could you hear overhead?","How warm was the surface under your hand?","What would you put just past the edge of your picture?"],"revisit":["How would you describe that spot in a different season?","What could someone sitting beside you have seen that you missed?"]},{"title":"The Corner by the Radio","period":"Evenings at home","first":"What could you hear when you settled in for the evening?","q":["Where did the sound come from?","What else was going on in the room?","How did you choose a good place to listen?","Where was the light coming from?","Who usually picked what to listen to?","How could you tell what time it was by ear?","What did your hands find to do while you listened?","Which voice would you know after just a few words?","What sound could draw you in from another room?","How did you make out the words over other noises?","What might get the two of you talking at once?","Where did you sit when you had company?","How loud did things get on a weekend?","What would you wait up a little longer to hear?","What took the place of that sound when it stopped?","Which part of the evening would you play back today?"],"follow":["What was the nearest piece of furniture?","What could you reach without getting up?","What did the seat feel like?","How would you hum a bit of what you heard?","Which sound seemed farthest away?","What detail would you put in the quietest corner?"],"revisit":["What could you still hear from the far end of the house?","How did the room change when a favorite program came on?"]},{"title":"The Bedroom Ceiling","period":"Late at night","first":"What did you see above you as the room grew dark?","q":["Which way did your bed face?","How high above you did the ceiling seem?","What angles did the walls make with the ceiling?","What could you make out with the light on?","What did you do just before turning out the light?","Where did light sneak in from outside?","How did a passing car change the view?","What shapes could you find in a shadow?","Which sounds came from overhead?","What made you comfortable on warm nights?","How did the bedding smell at the end of the day?","What words might you hear just before you fell asleep?","Whose schedule could you follow through the walls?","How did a storm sound from your pillow?","What looked different when daylight came?","What would you recognize about that ceiling now?"],"follow":["What was directly over your nose?","Where did the darkest patch begin?","What seemed to move very slowly?","How would you draw a circle of light?","What could you see if you turned on your side?","Which little mark would you give a name?"],"revisit":["Which part of the room would you know in the dark?","What would you tell a guest sleeping there for the first time?"]},{"title":"The Window I Still See","period":"Looking back today","first":"Which window comes to mind first when you picture that home today?","q":["Where are you in relation to that window?","How would you lead me there from the front door?","What time of year do you see through the glass?","What frames the view on either side?","How much of the street or yard can you see?","What is the first sound you would let in?","Which familiar face belongs in the scene?","What used to happen right below that window?","How did the room look the last time you stood there?","What might still be there if you went back?","What part of this view have you looked for in other homes?","Which detail came to you only as you drew?","What would you like to hear about the other drawing?","Where do the two pictures take different turns?","What would you tell someone who never saw this place?","What name would you give these two pictures together?"],"follow":["What part of the glass catches the light?","Where would you rest your chin to look out?","What color still comes through clearly?","Which line on your page matters most to you?","What might be just out of sight?","What would you like to leave as it is?"],"revisit":["What would you write on the back of your drawing a year from now?","Which view would you choose to open another conversation?"]}]</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const data=JSON.parse($('doorData').textContent);
+const key='wren.talk.vol02.v1';
+const fields=['nameA','nameB','year','place','a','b','line'];
+const blank=()=>({open:false,notes:data.map(()=>({done:false,nameA:'',nameB:'',year:'',place:'',a:'',b:'',line:''}))});
+const num=i=>String(i+1).padStart(2,'0');
+const used=r=>fields.some(k=>r[k].trim());
+const stage=$('stage');
+let book=blank(),saved=true;
+function caution(){
+  saved=false;
+  $('fault').textContent='This browser could not save your changes. Export TXT before closing this tab or reloading.';
+}
+try{
+  const raw=localStorage.getItem(key);
+  if(raw){
+    const old=JSON.parse(raw);
+    book.open=old.open===true;
+    book.notes.forEach((r,i)=>{
+      const s=old.notes?.[i]||{};
+      r.done=s.done===true;
+      fields.forEach(k=>{if(typeof s[k]==='string')r[k]=s[k]});
+    });
+  }
+}catch{caution()}
+function persist(){
+  try{
+    localStorage.setItem(key,JSON.stringify(book));
+    saved=true;
+    $('fault').textContent='';
+  }catch{caution()}
+  const status=saved?'Saved in this browser.':'Unsaved. Export TXT before you leave.';
+  if($('saved')&&$('saved').textContent!==status)$('saved').textContent=status;
+}
+function progress(){
+  const total=book.notes.filter(r=>r.done).length;
+  $('count').textContent=total+' of 12 complete';
+  $('track').innerHTML=book.notes.map(r=>'<span class="'+(r.done?'done':'')+'"></span>').join('');
+}
+function message(t=''){$('notice').textContent=t}
+function node(tag,parent,cls='',text=''){
+  const el=document.createElement(tag);
+  if(cls)el.className=cls;
+  if(text)el.textContent=text;
+  parent.append(el);
+  return el;
+}
+const div=(p,c)=>node('div',p,c);
+function button(p,label,action,cls='',id=''){
+  const b=node('button',p,cls,label);
+  b.type='button';
+  if(id)b.id=id;
+  b.addEventListener('click',action);
+  return b;
+}
+function jump(el){
+  if(!el.matches('button,input,textarea,summary'))el.tabIndex=-1;
+  el.focus();
+  el.scrollIntoView({block:'start'});
+}
+function view(active){
+  message();
+  stage.replaceChildren();
+  for(const b of document.querySelectorAll('nav button')){
+    if(b.id===active)b.setAttribute('aria-current','page');
+    else b.removeAttribute('aria-current');
+  }
+  document.title=({home:'Two Versions of Our First Place',compare:'Two-Version Compare',timeline:'Timeline',door:'Interview Recorder'})[active]+' · TALK · Volume 02';
+  window.scrollTo(0,0);
+}
+function headFocus(){
+  const h=stage.querySelector('h1');
+  h.tabIndex=-1;
+  h.focus();
+}
+function doorwayButton(p,i,cls=''){
+  return button(p,'Open doorway '+num(i),()=>interview(i),cls);
+}
+function home(focus=true){
+  view('home');
+  const hero=div(stage,'hero'),copy=div(hero,'stack');
+  node('p',copy,'over','Interview Recorder');
+  node('h1',copy,'','Two Versions of Our First Place');
+  node('p',copy,'','Draw the same room on two sheets of paper. Take turns telling the story. Keep the details that differ.');
+  const go=div(copy,'row');
+  if(!book.open)button(go,'Try doorway 01',()=>interview(0),'fill','start');
+  else {
+    const pending=book.notes.findIndex(r=>!r.done&&used(r));
+    const i=pending<0?book.notes.findIndex(r=>!r.done):pending;
+    if(i<0)button(go,'Read both versions',compare,'fill','start');
+    else button(go,(used(book.notes[i])?'Continue':'Open')+' doorway '+num(i),()=>interview(i),'fill','start');
+  }
+  button(go,'All doorways',()=>jump($('doors')));
+  hero.append($('art').content.cloneNode(true));
+  if(!book.open){
+    const box=div(stage,'access spread'),left=div(box,'stack tight'),row=div(box,'row');
+    const label=node('label',left,'','Unlock all 12 doorways');
+    label.htmlFor='code';
+    node('p',left,'','Enter the four digits on page 182.').id='hint';
+    const input=node('input',row);
+    input.id='code';input.inputMode='numeric';input.pattern='[0-9]{4}';input.autocomplete='off';
+    input.setAttribute('aria-describedby','hint error');
+    function unlock(){
+      if(input.value!=='6102'){
+        $('error').textContent='That code didn’t match. Check page 182 and try again.';
+        input.setAttribute('aria-invalid','true');input.focus();input.select();return;
+      }
+      book.open=true;persist();home();
+      message('All 12 doorways are open. Your notes are still here.');
+    }
+    input.addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
+    input.addEventListener('input',()=>{input.removeAttribute('aria-invalid');$('error').textContent=''});
+    button(row,'Unlock',unlock,'fill','unlock');
+    const err=node('p',box,'alert');
+    err.id='error';err.setAttribute('role','alert');
+  }
+  const list=node('section',stage,'section stack');
+  node('h2',list,'','The twelve doorways').id='doors';
+  const deck=div(list,'deck');
+  data.forEach((d,i)=>{
+    const locked=!book.open&&i>0,r=book.notes[i];
+    const card=node('article',deck,'card'+(locked?'':' openable'));
+    const top=div(card,'topline');
+    node('span',top,'num','Doorway '+num(i));
+    const status=node('span',top,'state'+(r.done?' complete':''),locked?'Locked':r.done?'Completed':used(r)?'In progress':'Open');
+    if(locked)status.insertAdjacentHTML('afterbegin','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 11V7a5 5 0 0 1 10 0v4M4 11h16v10H4zM12 14v4"/></svg>');
+    const title=div(card,'title stack tight');
+    node('h3',title,'',d.title);
+    node('p',title,'sub',d.period+' · Page '+(15+8*i));
+    node('p',card,'tileq',d.first);
+    if(locked)button(card,'Enter book code',()=>jump($('code'))).setAttribute('aria-label','Enter book code for doorway '+num(i));
+    else doorwayButton(card,i,i?'':'fill');
+  });
+  if(focus)headFocus();
+}
+function interview(i){
+  if(i&&!book.open){home();jump($('code'));return}
+  view('door');
+  const d=data[i],r=book.notes[i];
+  const top=div(stage,'spread');
+  node('p',top,'over','Doorway '+num(i)+' · Page '+(15+i*8));
+  button(top,'Back to doorways',()=>{home();jump($('doors'))});
+  const heading=div(stage,'stack tight');
+  node('h1',heading,'',d.title);
+  node('p',heading,'lead',d.period);
+  const sides=div(stage,'split section');
+  const left=node('section',sides,'stack');
+  const prompt=div(left,'prompt stack');
+  const title=node('p',prompt,'over','The First Question');
+  const text=node('p',prompt);
+  text.id='question';text.setAttribute('aria-live','polite');text.setAttribute('aria-atomic','true');
+  const nav=div(prompt,'row');
+  const prev=button(nav,'Previous',()=>change(index-1),'','prev');
+  const next=button(nav,'Next',()=>change(index+1),'','next');
+  button(prompt,'Notes',()=>jump($('notes')));
+  const qs=[d.first,...d.q,...d.follow,...d.revisit];
+  const picks=[];
+  let index=0;
+  function change(n){
+    if(n<0||n>=qs.length)return;
+    index=n;
+    text.textContent=qs[n];
+    title.textContent=n===0?'The First Question':n<=16?'Question '+n+' of 16':n<=22?'Follow-up '+(n-16)+' of 6':'Second visit '+(n-22)+' of 2';
+    prev.disabled=n===0;next.disabled=n===qs.length-1;
+    picks.forEach((b,j)=>b.setAttribute('aria-pressed',j===n?'true':'false'));
+  }
+  node('p',left,'sub',"Take your time. If you'd rather skip this one, that's fine.");
+  node('h2',left,'','Questions');
+  node('p',left,'','Choose a question to read aloud. One answer can be enough.');
+  function choose(p,n){
+    const b=button(p,qs[n],()=>{change(n);jump(text)},'ask');
+    picks.push(b);
+  }
+  choose(left,0);
+  for(const [label,low,high] of [['Questions 1–8',1,8],['Questions 9–16',9,16],['If the Story Stops',17,22],['Second Visits',23,24]]){
+    const details=node('details',left);
+    node('summary',details,'',label);
+    const ol=node('ol',details);
+    if(low===9)ol.start=9;
+    for(let j=low;j<=high;j++)choose(node('li',ol),j);
+  }
+  change(0);
+  const right=node('section',sides,'panel stack');
+  const h=node('h2',right,'','Notes');h.id='notes';
+  node('p',right,'sub','Ask before writing. Type each version in the speaker’s own words. You can leave any space blank.');
+  function field(p,k,t,lines){
+    const label=node('label',p,'',t);
+    const el=node(lines?'textarea':'input',label);
+    el.id=k;el.autocomplete='off';el.spellcheck=false;
+    if(lines)el.rows=lines;
+    el.value=r[k];
+    el.addEventListener('input',()=>{r[k]=el.value;persist()});
+    return el;
+  }
+  const dates=div(right,'dates');
+  field(dates,'year','Year or period');
+  field(dates,'place','Place');
+  field(right,'nameA','Name of speaker A');
+  field(right,'a','What A remembers',4);
+  field(right,'nameB','Name of speaker B');
+  field(right,'b','What B remembers',4);
+  field(right,'line','One line to keep together',3);
+  const confirm=node('p',right,'sub',saved?'Notes save here as you type.':'Unsaved. Export TXT before you leave.');
+  confirm.id='saved';confirm.setAttribute('role','status');
+  const bar=div(right,'bar');
+  const complete=button(bar,'Mark complete',()=>{
+    r.done=!r.done;persist();progress();setDone();
+  },'fill','done');
+  const doneMsg=node('p',right,'complete');doneMsg.setAttribute('aria-live','polite');
+  function setDone(){
+    complete.textContent=r.done?'Reopen doorway':'Mark complete';
+    doneMsg.textContent=(r.done?'Completed. ':'')+$('count').textContent+'.';
+  }
+  setDone();
+  if(i<11&&book.open)button(bar,'Next doorway',()=>interview(i+1));
+  else if(!book.open)button(bar,'Enter book code',()=>{home();jump($('code'))});
+  else button(bar,'All doorways',()=>home());
+  button(right,'Return to question',()=>jump(text));
+  const actions=div(stage,'row section');
+  button(actions,'Two-Version Compare',compare);
+  button(actions,'Timeline',timeline);
+  button(actions,'Export TXT',download);
+  headFocus();
+}
+function list(){
+  return book.notes.map((r,i)=>({i,r,d:data[i]})).filter(v=>book.open||v.i===0);
+}
+function dateNumber(s){
+  const m=s.match(/[0-9]{4}/);
+  return m?Number(m[0]):Infinity;
+}
+function ordered(rows){
+  return rows.sort((a,b)=>dateNumber(a.r.year)-dateNumber(b.r.year)||a.i-b.i);
+}
+function overview(id,title,subtitle){
+  view(id);
+  const parent=div(stage,'stack');
+  node('p',parent,'over','Two Versions of Our First Place');
+  node('h1',parent,'',title);
+  node('p',parent,'lead',subtitle);
+  if(!book.open){
+    const lock=div(parent,'access spread');
+    node('p',lock,'','Only doorway 01 is open. Your book code opens the other eleven.');
+    button(lock,'Enter book code',()=>{home();jump($('code'))});
+  }
+  headFocus();return parent;
+}
+function compare(){
+  const root=overview('compare','Two-Version Compare','Read the two accounts side by side. Let each detail stay where its speaker put it.');
+  for(const {i,d,r} of list()){
+    const entry=node('article',root,'entry stack');
+    node('p',entry,'over','Doorway '+num(i));
+    node('h2',entry,'',d.title);
+    if(r.year.trim()||r.place.trim())node('p',entry,'sub',[r.year,r.place].filter(s=>s.trim()).join(' · '));
+    const pair=div(entry,'pair versions');
+    for(const [name,k,who] of [['nameA','a','A'],['nameB','b','B']]){
+      const col=div(pair,'stack tight');
+      node('h3',col,'',r[name].trim()?who+' · '+r[name]:'Speaker '+who);
+      node('p',col,'copy',r[k].trim()||'No notes yet.');
+    }
+    if(r.line.trim()){
+      const line=div(entry,'keep');
+      node('strong',line,'','One line to keep');
+      node('p',line,'copy',r.line);
+    }
+    doorwayButton(entry,i);
+  }
+  button(root,'Back to doorways',()=>home());
+}
+function timeline(){
+  const root=overview('timeline','Timeline','Add a year and place in Notes. The first four-digit year sets the order. Entries without a year come last.');
+  for(const {i,r,d} of ordered(list())){
+    const entry=node('article',root,'entry timeline');
+    const left=div(entry,'stack tight');
+    node('p',left,'year',r.year.trim()||'Undated');
+    node('p',left,'',r.place.trim()||'Place not entered');
+    const center=div(entry,'stack tight');
+    node('p',center,'over','Doorway '+num(i));
+    node('h3',center,'',d.title);
+    if(r.line.trim())node('p',center,'copy',r.line);
+    doorwayButton(entry,i);
+  }
+  button(root,'Back to doorways',()=>home());
+}
+function download(){
+  const rows=list().filter(v=>used(v.r));
+  if(!rows.length){
+    message('Add a note, a name, a year or a place before exporting.');
+    jump($('notice'));return;
+  }
+  const out=['Two Versions of Our First Place','TALK · Volume 02',''];
+  const dated=ordered(rows.filter(({r})=>r.year.trim()||r.place.trim()));
+  if(dated.length){
+    out.push('Timeline','');
+    for(const {i,r,d} of dated)out.push([r.year.trim(),r.place.trim(),'Doorway '+num(i)+' · '+d.title].filter(Boolean).join(' | '));
+    out.push('');
+  }
+  out.push('Interview notes','');
+  for(const {i,r,d} of rows){
+    out.push('Doorway '+num(i)+' · '+d.title);
+    if(r.year.trim()||r.place.trim())out.push([r.year.trim(),r.place.trim()].filter(Boolean).join(' · '));
+    for(const [who,name,note] of [['Speaker A',r.nameA,r.a],['Speaker B',r.nameB,r.b]]){
+      if(name.trim()||note.trim()){
+        out.push('',[who,name.trim()].filter(Boolean).join(' · '));
+        if(note.trim())out.push(note.trim());
+      }
+    }
+    if(r.line.trim())out.push('','One line to keep',r.line.trim());
+    out.push('','');
+  }
+  const blob=new Blob([out.join('\n')],{type:'text/plain;charset=utf-8'});
+  const url=URL.createObjectURL(blob);
+  const link=node('a',document.body);
+  link.href=url;link.download='TALK02_Two_Versions.txt';link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),30000);
+  message('Your text file is ready. Keep it somewhere private.');
+}
+$('home').onclick=()=>home();
+$('compare').onclick=compare;
+$('timeline').onclick=timeline;
+$('export').onclick=download;
+$('reset').onclick=()=>$('confirm').showModal();
+$('cancel').onclick=()=>$('confirm').close();
+$('erase').onclick=()=>{
+  $('confirm').close();
+  try{localStorage.removeItem(key);saved=true;$('fault').textContent=''}
+  catch{saved=false;$('fault').textContent='This tab was cleared. Browser storage could not be cleared.'}
+  book=blank();progress();home();message(saved?'The notebook has been reset. Doorway 01 is open.':'This tab is clear.');
+};
+progress();home(false);
+</script>
+</body>
+</html>
